@@ -35,6 +35,14 @@ select:hover, input[type=search]:hover { border-color: var(--g300); }
 input[type=search] { padding-inline-start: 34px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M20 20l-3.5-3.5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: left 11px center; }
 html[dir=rtl] input[type=search] { background-position: right 11px center; }
 input[type=checkbox] { accent-color: var(--g600); }
+::-webkit-scrollbar { width: 12px; height: 12px; }
+::-webkit-scrollbar-track { background: #e8efec; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, var(--g300), var(--g500), var(--g800)); border-radius: 999px; border: 3px solid #e8efec; }
+::-webkit-scrollbar-thumb:horizontal { background: linear-gradient(90deg, var(--g300), var(--g500), var(--g800)); }
+::-webkit-scrollbar-thumb:hover { background: linear-gradient(180deg, var(--g400), var(--g600), var(--g900)); }
+::-webkit-scrollbar-thumb:horizontal:hover { background: linear-gradient(90deg, var(--g400), var(--g600), var(--g900)); }
+::-webkit-scrollbar-corner { background: #e8efec; }
+@supports (-moz-appearance: none) { * { scrollbar-color: var(--g500) #e8efec; } }
 @supports (appearance: base-select) {
   select, select::picker(select) { appearance: base-select; }
   select { display: inline-flex; align-items: center; }
