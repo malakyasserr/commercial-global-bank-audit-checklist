@@ -260,9 +260,8 @@ var I18N = {
       langH: "Languages",
       lang: "The whole checklist, including the action list, can be switched between English, Arabic and German with the buttons at the top. Arabic is shown right to left. The text of the standards stays in English, as in the official sources.",
       stdH: "Standards We Used",
-      std: "Banks that handle card payments have to follow PCI DSS. We also used ISO/IEC 27001 and the NIST frameworks because they are the most common international security standards. Every checklist item points to at least three of them.",
+      std: "We used two public NIST standards: the NIST Cybersecurity Framework (CSF) 2.0 and NIST SP 800-53 Rev. 5. Their full text is free online, so every reference shows the official wording and opens the exact control on NIST's site. Every item cites at least one NIST SP 800-53 control, and most also cite NIST CSF 2.0.",
       stdCols: ["Standard", "What it is", "Link"], officialPage: "Official page",
-      stdNote: "The NIST texts in the checklist are copied word for word from NIST (they are public). ISO/IEC 27001 and PCI DSS are paid documents, so for those we only give the control name and a short summary in our own words, with a link to the official page.",
       scoreH: "How We Rate Risk and Urgency",
       score: "For each item we ask: if this control is missing, how likely is an attack (L, from 1 = rare to 5 = almost certain) and how bad would it be for the bank (I, from 1 = small to 5 = severe)? The risk score is L x I.",
       scoreCols: ["Score", "Risk / Severity", "Urgency"], range: "{a} to {b}",
@@ -329,9 +328,8 @@ var I18N = {
       langH: "اللغات",
       lang: "يمكن تبديل قائمة التدقيق بالكامل، بما فيها قائمة الإجراءات، بين الإنجليزية والعربية والألمانية من الأزرار في أعلى الصفحة. تُعرض العربية من اليمين إلى اليسار. ويبقى نص المعايير باللغة الإنجليزية كما في المصادر الرسمية.",
       stdH: "المعايير التي استخدمناها",
-      std: "يجب على البنوك التي تتعامل مع مدفوعات البطاقات الالتزام بمعيار PCI DSS. واستخدمنا أيضًا ISO/IEC 27001 وأطر NIST لأنها أكثر معايير الأمن الدولية انتشارًا. كل بند في القائمة يشير إلى ثلاثة منها على الأقل.",
+      std: "استخدمنا معيارين عامين من NIST: إطار الأمن السيبراني (CSF) 2.0 وNIST SP 800-53 الإصدار 5. نصهما الكامل متاح مجانًا على الإنترنت، لذلك يعرض كل مرجع الصياغة الرسمية ويفتح الضابط نفسه على موقع NIST. يشير كل بند إلى ضابط واحد على الأقل من NIST SP 800-53، ومعظم البنود تشير أيضًا إلى NIST CSF 2.0.",
       stdCols: ["المعيار", "ما هو", "الرابط"], officialPage: "الصفحة الرسمية",
-      stdNote: "نصوص NIST في القائمة منقولة حرفيًا من NIST (فهي متاحة للعامة). أما ISO/IEC 27001 وPCI DSS فهي وثائق مدفوعة، لذلك نذكر لها اسم الضابط وملخصًا قصيرًا بكلماتنا مع رابط للصفحة الرسمية.",
       scoreH: "كيف نقيّم المخاطر والاستعجال",
       score: "لكل بند نسأل: إذا كان هذا الضابط غير موجود، ما مدى احتمال وقوع هجوم (L، من 1 = نادر إلى 5 = شبه مؤكد) وما مدى سوء أثره على البنك (I، من 1 = بسيط إلى 5 = جسيم)؟ درجة المخاطر = L × I.",
       scoreCols: ["الدرجة", "المخاطر / الخطورة", "الاستعجال"], range: "من {a} إلى {b}",
@@ -398,9 +396,8 @@ var I18N = {
       langH: "Sprachen",
       lang: "Die gesamte Checkliste, einschließlich der Maßnahmenliste, kann über die Schaltflächen oben zwischen Englisch, Arabisch und Deutsch umgeschaltet werden. Arabisch wird von rechts nach links angezeigt. Der Text der Standards bleibt wie in den offiziellen Quellen auf Englisch.",
       stdH: "Verwendete Standards",
-      std: "Banken, die Kartenzahlungen abwickeln, müssen PCI DSS einhalten. Außerdem haben wir ISO/IEC 27001 und die NIST-Frameworks verwendet, weil sie die verbreitetsten internationalen Sicherheitsstandards sind. Jeder Punkt der Checkliste verweist auf mindestens drei davon.",
+      std: "Wir haben zwei öffentliche NIST-Standards verwendet: das NIST Cybersecurity Framework (CSF) 2.0 und NIST SP 800-53 Rev. 5. Ihr vollständiger Text ist kostenlos online verfügbar, daher zeigt jede Referenz den offiziellen Wortlaut und öffnet genau die Kontrolle auf der NIST-Website. Jeder Punkt verweist auf mindestens eine Kontrolle aus NIST SP 800-53, die meisten zusätzlich auf NIST CSF 2.0.",
       stdCols: ["Standard", "Was es ist", "Link"], officialPage: "Offizielle Seite",
-      stdNote: "Die NIST-Texte in der Checkliste sind wörtlich von NIST übernommen (sie sind öffentlich). ISO/IEC 27001 und PCI DSS sind kostenpflichtige Dokumente, daher geben wir dafür nur den Namen der Kontrolle und eine kurze Zusammenfassung in eigenen Worten mit einem Link zur offiziellen Seite an.",
       scoreH: "Wie wir Risiko und Dringlichkeit bewerten",
       score: "Für jeden Punkt fragen wir: Wenn diese Kontrolle fehlt, wie wahrscheinlich ist ein Angriff (L, von 1 = selten bis 5 = fast sicher) und wie schlimm wäre er für die Bank (I, von 1 = gering bis 5 = schwer)? Der Risikowert ist L x I.",
       scoreCols: ["Wert", "Risiko / Schweregrad", "Dringlichkeit"], range: "{a} bis {b}",
@@ -465,7 +462,6 @@ function dueDate(u) { var d = today(); d.setDate(d.getDate() + URG_DAYS[u]); ret
 function refName(r) {
   var o = REFERENCES[r], s = STANDARDS[o.standard];
   var id = o.control;
-  if (o.standard === "ISO" && id.indexOf("A.") !== 0) id = "Clause " + id;
   return s.name + " " + id;
 }
 function pad2(n) { return ("0" + n).slice(-2); }
@@ -475,7 +471,7 @@ function refLink(r) {
   if (o.standard === "CSF") return "https://csrc.nist.gov/projects/cprt/catalog#/cprt/framework/version/CSF_2_0_0/home?element=" + o.control;
   return STANDARDS[o.standard].link;
 }
-function refTitle(r) { var o = REFERENCES[r]; return o.standard === "PCI" ? o.text : o.title; }
+function refTitle(r) { return REFERENCES[r].title; }
 function framed() { try { return window.self !== window.top; } catch (e) { return true; } }
 function presenter(i) { return S.team[i - 1].n; }
 
@@ -680,7 +676,6 @@ function aboutView() {
     "<h2>" + esc(A.stdH) + "</h2><p>" + esc(A.std) + "</p>" +
     '<div class="wide"><table class="grid"><tr>' + A.stdCols.map(function (h) { return "<th>" + esc(h) + "</th>"; }).join("") + "</tr>" +
     Object.keys(STANDARDS).map(function (k) { var s = STANDARDS[k]; return '<tr><td dir="ltr"><b>' + esc(s.name) + '</b></td><td dir="ltr">' + esc(s.fullName) + '</td><td><a href="' + s.link + '" target="_blank" rel="noopener">' + esc(A.officialPage) + "</a></td></tr>"; }).join("") + "</table></div>" +
-    '<p class="small">' + esc(A.stdNote) + "</p>" +
     "<h2>" + esc(A.scoreH) + "</h2><p>" + esc(A.score) + "</p>" + matrixTable() +
     '<table class="grid" style="max-width:620px"><tr>' + A.scoreCols.map(function (h) { return "<th>" + esc(h) + "</th>"; }).join("") + "</tr>" +
     ranges.map(function (r) { return "<tr><td>" + esc(fmt(A.range, { a: r[0], b: r[1] })) + '</td><td><span class="' + r[2] + '">' + esc(T.sev[r[2]]) + "</span></td><td>" + esc(T.urg[r[3]]) + "</td></tr>"; }).join("") + "</table>" +
@@ -768,7 +763,7 @@ function showRef(r) {
   var used = ITEMS.filter(function (it) { return it.refs.indexOf(r) >= 0; }).map(function (it) { return it.id; });
   openPop('<h3 dir="ltr" style="text-align:start">' + esc(refName(r)) + "</h3>" +
     (T.ref.enNote ? '<p class="note">' + esc(T.ref.enNote) + "</p>" : "") +
-    (o.standard === "PCI" ? "" : '<p dir="ltr" lang="en" style="text-align:left"><b>' + esc(o.title) + "</b></p>") +
+    '<p dir="ltr" lang="en" style="text-align:left"><b>' + esc(o.title) + "</b></p>" +
     '<div class="txt" dir="ltr" lang="en">' + esc(o.text) + "</div>" +
     '<p class="small">' + esc(T.ref.source) + ' <span dir="ltr">' + esc(s.fullName) + "</span><br>" + esc(T.ref.used) + " " + used.map(bdi).join(", ") + "</p>" +
     '<p style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><a href="' + esc(refLink(r)) + '" target="_blank" rel="noopener">' + esc(T.ref.open) + '</a><button type="button" data-close>' + esc(T.ses.close) + "</button></p>");
