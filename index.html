@@ -35,6 +35,17 @@ select:hover, input[type=search]:hover { border-color: var(--g300); }
 input[type=search] { padding-inline-start: 34px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M20 20l-3.5-3.5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: left 11px center; }
 html[dir=rtl] input[type=search] { background-position: right 11px center; }
 input[type=checkbox] { accent-color: var(--g600); }
+@supports (appearance: base-select) {
+  select, select::picker(select) { appearance: base-select; }
+  select { display: inline-flex; align-items: center; }
+  select::picker-icon { display: none; }
+  select::picker(select) { border: 1px solid var(--g200); border-radius: 14px; padding: 6px; margin-top: 6px; background: rgba(255,255,255,.97); box-shadow: 0 14px 34px rgba(6,78,59,.16); }
+  select option { border-radius: 9px; padding: 7px 12px; margin: 1px 0; color: var(--ink); font-size: 14.5px; }
+  select option::checkmark { display: none; }
+  select option:hover, select option:focus-visible { background: rgba(16,185,129,.10); outline: none; }
+  select option:checked { background: rgba(16,185,129,.20); color: var(--g900); font-weight: 600; }
+}
+
 
 #top { background: rgba(255,255,255,.88); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); z-index: 20; box-shadow: 0 1px 0 var(--line), 0 6px 20px rgba(15,23,42,.04); position: relative; }
 #top::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: linear-gradient(90deg, var(--g300), var(--g500), var(--g800)); }
@@ -63,7 +74,7 @@ html[lang=ar] .cover { font-family: "Times New Roman", "Traditional Arabic", "No
 .cover .c4 { font-weight: bold; font-size: 21px; margin: 32px 0 8px; }
 .cover table { border-collapse: collapse; font-size: 19px; text-align: start; }
 .cover td { padding: 6px 18px; }
-.cover td span[contenteditable] { cursor: text; unicode-bidi: isolate; white-space: nowrap; }
+.cover td span { unicode-bidi: isolate; white-space: nowrap; }
 .cover .c5 { font-size: 19px; margin-top: 46px; }
 .cover .edit { margin-top: auto; padding-top: 30px; font-size: 13px; color: var(--muted); font-family: "Segoe UI", system-ui, Arial, sans-serif; }
 .cover .pick { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 10px; }
@@ -212,7 +223,6 @@ var I18N = {
     urgShort: ["Immediate", "1-2 weeks", "1-3 months", "3-6 months"],
     f: { tldr: "TL;DR", section: "Section", std: "Standard & Control", q: "Audit Question", acts: "Action Items", risk: "Risk / Severity", urg: "Urgency", just: "Justification", ev: "Evidence to Request", who: "Who to Ask", pres: "Presented by", st: "Status", notes: "Client Answer / Notes" },
     notesPh: "What did the client say? What proof did we see?",
-    refHint: "Hover over a reference to see its name, or click it to read the text and open the official source.",
     impr: "Improvement",
     score: "score {s} = likelihood {l} x impact {i}",
     rate: "Change after the client answers:", lik: "likelihood", imp: "impact",
@@ -232,8 +242,8 @@ var I18N = {
     actEmpty: "There are no open items yet. Mark items as \"Not compliant\" or \"Partially compliant\" in the checklist first.",
     dueBy: "due by", actCols: ["#", "Item", "Open action items", "Risk", "Status", "Responsible", "Standards"], clientSaid: "Client said:", copied: "Copied",
     ses: { title: "Session", note: "The answers are saved in this browser only.", saveLoad: "Save or load answers", clear: "Clear all answers", close: "Close", clearQ: "Clear all answers?", clearNote: "This removes every status, tick and note in this browser.", yes: "Yes, clear", cancel: "Cancel", slNote: "Copy this text to keep your answers, or paste saved text and press Load.", copyBtn: "Copy", load: "Load" },
-    ref: { official: "Official text, copied word for word.", summary: "Short summary in our own words. Please check the official document for the exact text.", source: "Source:", used: "Used in:", open: "Open the official source", enNote: "", find: "This standard has no public page for each control. Open the document and go to {c}." },
-    cover: { c1: "Information Security", c2: "Course Project", c3: "Cybersecurity Audit Checklist for<br>Commercial Global Bank", by: "Submitted by:", name: "Name:", id: "ID#:", dr: "Dr:", drName: "Amr Saber", edit: "You can click on a name or ID to edit it.", open: "Open the checklist" },
+    ref: { official: "Official text, copied word for word.", summary: "Short summary in our own words. Please check the official document for the exact text.", source: "Source:", used: "Used in:", open: "Open the official source", enNote: "" },
+    cover: { c1: "Information Security", c2: "Course Project", c3: "Cybersecurity Audit Checklist for<br>Commercial Global Bank", by: "Submitted by:", name: "Name:", id: "ID#:", dr: "Dr:", drName: "Amr Saber", open: "Open the checklist" },
     listTitle: "Prioritized Action List - Commercial Global Bank",
     csvCols: ["Priority", "Urgency", "Due by", "Item", "Section", "Risk", "Score", "Status", "Action item", "Type", "Responsible", "Standards"], required: "Required",
     about: {
@@ -282,7 +292,6 @@ var I18N = {
     urgShort: ["فوري", "1-2 أسبوع", "1-3 أشهر", "3-6 أشهر"],
     f: { tldr: "باختصار", section: "المجال", std: "المعيار والضابط", q: "سؤال التدقيق", acts: "بنود الإجراءات", risk: "المخاطر / الخطورة", urg: "مدى الاستعجال", just: "المبرر", ev: "الأدلة المطلوبة", who: "من نسأل", pres: "يقدّمه", st: "الحالة", notes: "إجابة العميل / ملاحظات" },
     notesPh: "ماذا قال العميل؟ وما الدليل الذي رأيناه؟",
-    refHint: "مرّر المؤشر فوق المرجع لرؤية اسمه، أو اضغط عليه لقراءة النص وفتح المصدر الرسمي.",
     impr: "تحسين",
     score: "الدرجة {s} = الاحتمالية {l} × الأثر {i}",
     rate: "عدّل بعد إجابة العميل:", lik: "الاحتمالية", imp: "الأثر",
@@ -302,8 +311,8 @@ var I18N = {
     actEmpty: "لا توجد بنود مفتوحة بعد. حدّد أولًا البنود \"غير ممتثل\" أو \"ممتثل جزئيًا\" في قائمة التدقيق.",
     dueBy: "الموعد النهائي", actCols: ["#", "البند", "الإجراءات المفتوحة", "المخاطر", "الحالة", "المسؤول", "المعايير"], clientSaid: "قال العميل:", copied: "تم النسخ",
     ses: { title: "الجلسة", note: "تُحفظ الإجابات في هذا المتصفح فقط.", saveLoad: "حفظ أو تحميل الإجابات", clear: "مسح كل الإجابات", close: "إغلاق", clearQ: "مسح كل الإجابات؟", clearNote: "سيؤدي هذا إلى حذف كل الحالات والعلامات والملاحظات في هذا المتصفح.", yes: "نعم، امسح", cancel: "إلغاء", slNote: "انسخ هذا النص للاحتفاظ بإجاباتك، أو الصق نصًا محفوظًا واضغط تحميل.", copyBtn: "نسخ", load: "تحميل" },
-    ref: { official: "نص رسمي منقول حرفيًا.", summary: "ملخص قصير بكلماتنا. يُرجى الرجوع إلى الوثيقة الرسمية للنص الدقيق.", source: "المصدر:", used: "مستخدم في:", open: "فتح المصدر الرسمي", find: "لا توجد صفحة عامة لكل ضابط في هذا المعيار. افتح الوثيقة وانتقل إلى {c}.", enNote: "نص المعيار معروض باللغة الإنجليزية كما في المصدر الرسمي، حتى يمكن مطابقته كلمة بكلمة." },
-    cover: { c1: "أمن المعلومات", c2: "مشروع المقرر", c3: "قائمة تدقيق الأمن السيبراني<br>للبنك التجاري العالمي", by: "مقدَّم من:", name: "الاسم:", id: "الرقم الجامعي:", dr: "د:", drName: "عمرو صابر", edit: "يمكنك الضغط على أي اسم أو رقم لتعديله.", open: "افتح قائمة التدقيق" },
+    ref: { official: "نص رسمي منقول حرفيًا.", summary: "ملخص قصير بكلماتنا. يُرجى الرجوع إلى الوثيقة الرسمية للنص الدقيق.", source: "المصدر:", used: "مستخدم في:", open: "فتح المصدر الرسمي", enNote: "نص المعيار معروض باللغة الإنجليزية كما في المصدر الرسمي، حتى يمكن مطابقته كلمة بكلمة." },
+    cover: { c1: "أمن المعلومات", c2: "مشروع المقرر", c3: "قائمة تدقيق الأمن السيبراني<br>للبنك التجاري العالمي", by: "مقدَّم من:", name: "الاسم:", id: "الرقم الجامعي:", dr: "د:", drName: "عمرو صابر", open: "افتح قائمة التدقيق" },
     listTitle: "قائمة الإجراءات حسب الأولوية - البنك التجاري العالمي",
     csvCols: ["الأولوية", "الاستعجال", "الموعد النهائي", "البند", "المجال", "المخاطر", "الدرجة", "الحالة", "الإجراء", "النوع", "المسؤول", "المعايير"], required: "مطلوب",
     about: {
@@ -352,7 +361,6 @@ var I18N = {
     urgShort: ["Sofort", "1-2 Wochen", "1-3 Monate", "3-6 Monate"],
     f: { tldr: "Kurz gesagt", section: "Bereich", std: "Standard & Kontrolle", q: "Auditfrage", acts: "Maßnahmen", risk: "Risiko / Schweregrad", urg: "Dringlichkeit", just: "Begründung", ev: "Anzufordernde Nachweise", who: "Ansprechpartner", pres: "Vorgestellt von", st: "Status", notes: "Antwort des Kunden / Notizen" },
     notesPh: "Was hat der Kunde gesagt? Welchen Nachweis haben wir gesehen?",
-    refHint: "Fahren Sie mit der Maus über eine Referenz, um ihren Namen zu sehen, oder klicken Sie darauf, um den Text zu lesen und die offizielle Quelle zu öffnen.",
     impr: "Verbesserung",
     score: "Wert {s} = Wahrscheinlichkeit {l} x Auswirkung {i}",
     rate: "Nach der Antwort des Kunden anpassen:", lik: "Wahrscheinlichkeit", imp: "Auswirkung",
@@ -372,8 +380,8 @@ var I18N = {
     actEmpty: "Es gibt noch keine offenen Punkte. Markieren Sie zuerst Punkte in der Checkliste als \"Nicht konform\" oder \"Teilweise konform\".",
     dueBy: "fällig bis", actCols: ["#", "Punkt", "Offene Maßnahmen", "Risiko", "Status", "Verantwortlich", "Standards"], clientSaid: "Kunde sagte:", copied: "Kopiert",
     ses: { title: "Sitzung", note: "Die Antworten werden nur in diesem Browser gespeichert.", saveLoad: "Antworten speichern oder laden", clear: "Alle Antworten löschen", close: "Schließen", clearQ: "Alle Antworten löschen?", clearNote: "Dadurch werden alle Status, Häkchen und Notizen in diesem Browser entfernt.", yes: "Ja, löschen", cancel: "Abbrechen", slNote: "Kopieren Sie diesen Text, um Ihre Antworten zu behalten, oder fügen Sie gespeicherten Text ein und klicken Sie auf Laden.", copyBtn: "Kopieren", load: "Laden" },
-    ref: { official: "Offizieller Text, wörtlich übernommen.", summary: "Kurze Zusammenfassung in unseren eigenen Worten. Den genauen Text finden Sie im offiziellen Dokument.", source: "Quelle:", used: "Verwendet in:", open: "Offizielle Quelle öffnen", find: "Für diesen Standard gibt es keine öffentliche Seite pro Kontrolle. Öffnen Sie das Dokument und gehen Sie zu {c}.", enNote: "Der Text des Standards wird wie in der offiziellen Quelle auf Englisch angezeigt, damit er Wort für Wort geprüft werden kann." },
-    cover: { c1: "Informationssicherheit", c2: "Kursprojekt", c3: "Checkliste für das Cybersicherheits-Audit<br>der Commercial Global Bank", by: "Eingereicht von:", name: "Name:", id: "Matrikel-Nr.:", dr: "Dr.:", drName: "Amr Saber", edit: "Sie können auf einen Namen oder eine Nummer klicken, um sie zu bearbeiten.", open: "Checkliste öffnen" },
+    ref: { official: "Offizieller Text, wörtlich übernommen.", summary: "Kurze Zusammenfassung in unseren eigenen Worten. Den genauen Text finden Sie im offiziellen Dokument.", source: "Quelle:", used: "Verwendet in:", open: "Offizielle Quelle öffnen", enNote: "Der Text des Standards wird wie in der offiziellen Quelle auf Englisch angezeigt, damit er Wort für Wort geprüft werden kann." },
+    cover: { c1: "Informationssicherheit", c2: "Kursprojekt", c3: "Checkliste für das Cybersicherheits-Audit<br>der Commercial Global Bank", by: "Eingereicht von:", name: "Name:", id: "Matrikel-Nr.:", dr: "Dr.:", drName: "Amr Saber", open: "Checkliste öffnen" },
     listTitle: "Priorisierte Maßnahmenliste - Commercial Global Bank",
     csvCols: ["Priorität", "Dringlichkeit", "Fällig bis", "Punkt", "Bereich", "Risiko", "Wert", "Status", "Maßnahme", "Art", "Verantwortlich", "Standards"], required: "Erforderlich",
     about: {
@@ -430,7 +438,7 @@ try {
   if (saved) { for (var k in saved) S[k] = saved[k]; }
 } catch (e) {}
 for (var fk in F0) if (S.f[fk] === undefined) S.f[fk] = F0[fk];
-S.team = TEAM_DEFAULT.map(function (d, i) { var m = (S.team || [])[i]; return m && m.n ? m : d; });
+S.team = TEAM_DEFAULT;
 try { var qp = new URLSearchParams(location.search).get("lang"); if (LANGS.indexOf(qp) >= 0) S.lang = qp; } catch (e) {}
 if (LANGS.indexOf(S.lang) < 0) S.lang = "en";
 if (VIEWS.indexOf(S.view) < 0) S.view = "cover";
@@ -467,12 +475,6 @@ function refLink(r) {
   if (o.standard === "CSF") return "https://csrc.nist.gov/projects/cprt/catalog#/cprt/framework/version/CSF_2_0_0/home?element=" + o.control;
   return STANDARDS[o.standard].link;
 }
-function refWhere(r) {
-  var o = REFERENCES[r];
-  if (o.standard === "PCI") return "Requirement " + o.control;
-  if (o.standard === "ISO") return o.control.indexOf("A.") === 0 ? "Annex A, control " + o.control.slice(2) : "Clause " + o.control;
-  return "";
-}
 function refTitle(r) { var o = REFERENCES[r]; return o.standard === "PCI" ? o.text : o.title; }
 function framed() { try { return window.self !== window.top; } catch (e) { return true; } }
 function presenter(i) { return S.team[i - 1].n; }
@@ -494,7 +496,7 @@ function chips(c, withNs) {
 
 function coverHTML() {
   var rows = S.team.map(function (m, i) {
-    return "<tr><td>" + esc(T.cover.name) + ' <span contenteditable="true" spellcheck="false" dir="ltr" data-tm="' + i + '" data-k="n">' + esc(m.n) + "</span></td><td>" + esc(T.cover.id) + ' <span contenteditable="true" spellcheck="false" dir="ltr" data-tm="' + i + '" data-k="id">' + esc(m.id) + "</span></td></tr>";
+    return "<tr><td>" + esc(T.cover.name) + ' <span dir="ltr">' + esc(m.n) + "</span></td><td>" + esc(T.cover.id) + ' <span dir="ltr">' + esc(m.id) + "</span></td></tr>";
   }).join("");
   var c1 = S.lang === "en" ? "BINF711- " + esc(T.cover.c1) : "<bdi>BINF711</bdi> - " + esc(T.cover.c1);
   return '<div class="cover-bg"><div class="cover" dir="ltr">' +
@@ -505,7 +507,7 @@ function coverHTML() {
     '<p class="c4" dir="auto">' + esc(T.cover.by) + "</p>" +
     '<table dir="' + (S.lang === "ar" ? "rtl" : "ltr") + '">' + rows + "</table>" +
     '<p class="c5" dir="' + (S.lang === "ar" ? "rtl" : "ltr") + '"><b>' + esc(T.cover.dr) + "</b> " + esc(T.cover.drName) + "</p>" +
-    '<div class="edit noprint" dir="' + (S.lang === "ar" ? "rtl" : "ltr") + '"><p>' + esc(T.cover.edit) + '</p><div class="pick">' +
+    '<div class="edit noprint" dir="' + (S.lang === "ar" ? "rtl" : "ltr") + '"><div class="pick">' +
     LANGS.map(function (l) { return '<button type="button" data-lang="' + l + '"' + (l === S.lang ? ' class="main"' : "") + ">" + esc(I18N[l].langName) + "</button>"; }).join("") +
     '</div><p style="margin-top:14px"><button class="main" data-go="checklist">' + esc(T.cover.open) + "</button></p></div>" +
     "</div></div>";
@@ -549,7 +551,7 @@ function itemTable(it) {
   return '<table class="it">' +
     "<tr><th>" + esc(T.f.tldr) + "</th><td>" + esc(tx(it, "tldr")) + "</td></tr>" +
     "<tr><th>" + esc(T.f.section) + "</th><td>" + esc(domain(it.section)) + "</td></tr>" +
-    "<tr><th>" + esc(T.f.std) + "</th><td><div class=\"refs\">" + refs + "</div>" + '<div class="small noprint" style="margin-top:6px">' + esc(T.refHint) + "</div></td></tr>" +
+    "<tr><th>" + esc(T.f.std) + "</th><td><div class=\"refs\">" + refs + "</div></td></tr>" +
     "<tr><th>" + esc(T.f.q) + "</th><td>" + esc(tx(it, "question")) + "</td></tr>" +
     "<tr><th>" + esc(T.f.acts) + "</th><td><ul>" + acts + "</ul></td></tr>" +
     "<tr><th>" + esc(T.f.risk) + "</th><td>" + riskCell + "</td></tr>" +
@@ -754,7 +756,6 @@ app.addEventListener("input", function (e) {
     return;
   }
   if ((id = el.getAttribute("data-note"))) { st(find(id)).n = el.value; save(); return; }
-  if (el.getAttribute("data-tm") !== null) { S.team[+el.getAttribute("data-tm")][el.getAttribute("data-k")] = el.textContent.trim(); save(); }
 });
 function find(id) { for (var i = 0; i < ITEMS.length; i++) if (ITEMS[i].id === id) return ITEMS[i]; }
 
@@ -763,14 +764,13 @@ function openPop(html, fit) { popBox.className = "box" + (fit ? " fit" : ""); po
 function closePop() { pop.className = ""; }
 document.addEventListener("keydown", function (e) { if (e.key === "Escape") closePop(); });
 function showRef(r) {
-  var o = REFERENCES[r], s = STANDARDS[o.standard], where = refWhere(r);
+  var o = REFERENCES[r], s = STANDARDS[o.standard];
   var used = ITEMS.filter(function (it) { return it.refs.indexOf(r) >= 0; }).map(function (it) { return it.id; });
   openPop('<h3 dir="ltr" style="text-align:start">' + esc(refName(r)) + "</h3>" +
     (T.ref.enNote ? '<p class="note">' + esc(T.ref.enNote) + "</p>" : "") +
     (o.standard === "PCI" ? "" : '<p dir="ltr" lang="en" style="text-align:left"><b>' + esc(o.title) + "</b></p>") +
     '<div class="txt" dir="ltr" lang="en">' + esc(o.text) + "</div>" +
     '<p class="small">' + (o.type === "official" ? "" : esc(T.ref.summary) + "<br>") + esc(T.ref.source) + ' <span dir="ltr">' + esc(s.fullName) + "</span><br>" + esc(T.ref.used) + " " + used.map(bdi).join(", ") + "</p>" +
-    (where ? '<p class="note">' + fmt(esc(T.ref.find), { c: "<b>" + bdi(where) + "</b>" }) + "</p>" : "") +
     '<p style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><a href="' + esc(refLink(r)) + '" target="_blank" rel="noopener">' + esc(T.ref.open) + '</a><button type="button" data-close>' + esc(T.ses.close) + "</button></p>");
 }
 
@@ -785,10 +785,10 @@ document.getElementById("sessionBtn").addEventListener("click", function () {
   document.getElementById("sSave").onclick = function () {
     popBox.className = "box";
     popBox.innerHTML = "<h3>" + esc(X.saveLoad) + "</h3><p>" + esc(X.slNote) + "</p>" +
-      '<textarea id="sJson">' + esc(JSON.stringify({ it: S.it, team: S.team })) + '</textarea><div class="btnrow"><button type="button" id="sCopy">' + esc(X.copyBtn) + '</button><button type="button" id="sLoad" class="main">' + esc(X.load) + '</button><button type="button" data-close>' + esc(X.close) + "</button></div>";
+      '<textarea id="sJson">' + esc(JSON.stringify({ it: S.it })) + '</textarea><div class="btnrow"><button type="button" id="sCopy">' + esc(X.copyBtn) + '</button><button type="button" id="sLoad" class="main">' + esc(X.load) + '</button><button type="button" data-close>' + esc(X.close) + "</button></div>";
     document.getElementById("sCopy").onclick = function (e) { copy(document.getElementById("sJson").value, e.target); };
     document.getElementById("sLoad").onclick = function () {
-      try { var o = JSON.parse(document.getElementById("sJson").value); if (o.it) S.it = o.it; if (o.team) S.team = o.team; save(); closePop(); render(); }
+      try { var o = JSON.parse(document.getElementById("sJson").value); if (o.it) S.it = o.it; save(); closePop(); render(); }
       catch (err) { document.getElementById("sJson").style.borderColor = "#c00000"; }
     };
   };
