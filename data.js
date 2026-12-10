@@ -4,20 +4,10 @@ const STANDARDS = {
     "fullName": "NIST SP 800-53 Rev. 5 (Release 5.2.0), Security and Privacy Controls for Information Systems and Organizations",
     "link": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
   },
-  "ISO": {
-    "name": "ISO/IEC 27001:2022",
-    "fullName": "ISO/IEC 27001:2022 Information security, cybersecurity and privacy protection - Information security management systems - Requirements (Annex A, Table A.1)",
-    "link": "https://www.iso.org/standard/27001"
-  },
   "CSF": {
     "name": "NIST CSF 2.0",
     "fullName": "NIST Cybersecurity Framework (CSF) 2.0 - NIST CSWP 29, Appendix A (CSF Core)",
     "link": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
-  },
-  "PCI": {
-    "name": "PCI DSS v4.0.1",
-    "fullName": "Payment Card Industry Data Security Standard v4.0.1 - Requirements and Testing Procedures",
-    "link": "https://www.pcisecuritystandards.org/document_library/"
   }
 };
 
@@ -212,13 +202,6 @@ const PEOPLE = {
 };
 
 const REFERENCES = {
-  "ISO:6.1.2": {
-    "standard": "ISO",
-    "control": "6.1.2",
-    "title": "Information security risk assessment",
-    "text": "Define and apply a repeatable process that identifies risks to the confidentiality, integrity and availability of information, names a risk owner for each, and analyses and evaluates them against agreed risk-acceptance criteria.",
-    "type": "summary"
-  },
   "CSF:ID.RA-05": {
     "standard": "CSF",
     "control": "ID.RA-05",
@@ -232,20 +215,6 @@ const REFERENCES = {
     "title": "Risk Assessment",
     "text": "a. Conduct a risk assessment, including:\n  1. Identifying threats to and vulnerabilities in the system;\n  2. Determining the likelihood and magnitude of harm from unauthorized access, use, disclosure, disruption, modification, or destruction of the system, the information it processes, stores, or transmits, and any related information; and\n  3. Determining the likelihood and impact of adverse effects on individuals arising from the processing of personally identifiable information;\nb. Integrate risk assessment results and risk management decisions from the organization and mission or business process perspectives with system-level risk assessments;\nc. Document risk assessment results in [Selection: security and privacy plans; risk assessment report; {{ insert: param, ra-03_odp.02 }} ];\nd. Review risk assessment results [Assignment: frequency];\ne. Disseminate risk assessment results to [Assignment: personnel or roles] ; and\nf. Update the risk assessment [Assignment: frequency] or when there are significant changes to the system, its environment of operation, or other conditions that may impact the security or privacy state of the system.",
     "type": "official"
-  },
-  "PCI:12.3.1": {
-    "standard": "PCI",
-    "control": "12.3.1",
-    "title": "Requirement 12.3.1",
-    "text": "Every requirement that allows flexible frequency is supported by a documented targeted risk analysis.",
-    "type": "summary"
-  },
-  "ISO:A.5.12": {
-    "standard": "ISO",
-    "control": "A.5.12",
-    "title": "Classification of information",
-    "text": "Information is classified according to the organization's security needs, based on confidentiality, integrity, availability and relevant stakeholder requirements.",
-    "type": "summary"
   },
   "CSF:ID.AM-07": {
     "standard": "CSF",
@@ -261,27 +230,6 @@ const REFERENCES = {
     "text": "a. Identify and document the location of [Assignment: information] and the specific system components on which the information is processed and stored;\nb. Identify and document the users who have access to the system and system components where the information is processed and stored; and\nc. Document changes to the location (i.e., system or system components) where the information is processed and stored.",
     "type": "official"
   },
-  "PCI:1.2.4": {
-    "standard": "PCI",
-    "control": "1.2.4",
-    "title": "Requirement 1.2.4",
-    "text": "Accurate data-flow diagrams show all account data flows across systems and networks and are updated when the environment changes.",
-    "type": "summary"
-  },
-  "PCI:12.5.2": {
-    "standard": "PCI",
-    "control": "12.5.2",
-    "title": "Requirement 12.5.2",
-    "text": "PCI DSS scope is documented and confirmed at least once every 12 months and upon significant change to the in-scope environment.",
-    "type": "summary"
-  },
-  "ISO:A.6.3": {
-    "standard": "ISO",
-    "control": "A.6.3",
-    "title": "Information security awareness, education and training",
-    "text": "Personnel and relevant parties receive suitable awareness, education and training, with regular updates relevant to their job.",
-    "type": "summary"
-  },
   "CSF:PR.AT-01": {
     "standard": "CSF",
     "control": "PR.AT-01",
@@ -296,27 +244,6 @@ const REFERENCES = {
     "text": "Provide literacy training on recognizing and reporting potential and actual instances of social engineering and social mining.",
     "type": "official"
   },
-  "PCI:12.6.3.1": {
-    "standard": "PCI",
-    "control": "12.6.3.1",
-    "title": "Requirement 12.6.3.1",
-    "text": "Security awareness training covers threats and vulnerabilities that could affect the CDE, including phishing and social engineering.",
-    "type": "summary"
-  },
-  "PCI:5.4.1": {
-    "standard": "PCI",
-    "control": "5.4.1",
-    "title": "Requirement 5.4.1",
-    "text": "Processes and automated mechanisms detect and protect personnel against phishing attacks.",
-    "type": "summary"
-  },
-  "ISO:A.8.5": {
-    "standard": "ISO",
-    "control": "A.8.5",
-    "title": "Secure authentication",
-    "text": "Secure authentication technologies and procedures are implemented according to access restrictions and the access control policy.",
-    "type": "summary"
-  },
   "CSF:PR.AA-03": {
     "standard": "CSF",
     "control": "PR.AA-03",
@@ -330,27 +257,6 @@ const REFERENCES = {
     "title": "Multi-factor Authentication to Privileged Accounts",
     "text": "Implement multi-factor authentication for access to privileged accounts.",
     "type": "official"
-  },
-  "PCI:8.4.2": {
-    "standard": "PCI",
-    "control": "8.4.2",
-    "title": "Requirement 8.4.2",
-    "text": "MFA is implemented for all non-console access into the CDE.",
-    "type": "summary"
-  },
-  "PCI:8.5.1": {
-    "standard": "PCI",
-    "control": "8.5.1",
-    "title": "Requirement 8.5.1",
-    "text": "MFA systems resist replay, cannot be bypassed by any user (including administrators) except by documented, time-limited management exception, use at least two different factor types, and require all factors to succeed before access.",
-    "type": "summary"
-  },
-  "ISO:A.5.18": {
-    "standard": "ISO",
-    "control": "A.5.18",
-    "title": "Access rights",
-    "text": "Access rights are provisioned, reviewed, modified and removed in line with the access control policy.",
-    "type": "summary"
   },
   "CSF:PR.AA-05": {
     "standard": "CSF",
@@ -373,47 +279,12 @@ const REFERENCES = {
     "text": "a. Identify and document [Assignment: duties of individuals] ; and\nb. Define system access authorizations to support separation of duties.",
     "type": "official"
   },
-  "PCI:7.2.4": {
-    "standard": "PCI",
-    "control": "7.2.4",
-    "title": "Requirement 7.2.4",
-    "text": "All user accounts and their privileges, including third-party/vendor accounts, are reviewed at least once every six months and inappropriate access is addressed.",
-    "type": "summary"
-  },
-  "PCI:8.2.6": {
-    "standard": "PCI",
-    "control": "8.2.6",
-    "title": "Requirement 8.2.6",
-    "text": "Inactive user accounts are removed or disabled within 90 days of inactivity.",
-    "type": "summary"
-  },
-  "ISO:A.8.2": {
-    "standard": "ISO",
-    "control": "A.8.2",
-    "title": "Privileged access rights",
-    "text": "The allocation and use of privileged access rights are restricted and managed.",
-    "type": "summary"
-  },
   "53:AC-6(5)": {
     "standard": "53",
     "control": "AC-6(5)",
     "title": "Privileged Accounts",
     "text": "Restrict privileged accounts on the system to [Assignment: personnel or roles].",
     "type": "official"
-  },
-  "PCI:8.6.1": {
-    "standard": "PCI",
-    "control": "8.6.1",
-    "title": "Requirement 8.6.1",
-    "text": "System or application accounts that can be used for interactive login are prevented from doing so unless needed under exception, time-limited, approved and attributable to an individual.",
-    "type": "summary"
-  },
-  "ISO:A.5.17": {
-    "standard": "ISO",
-    "control": "A.5.17",
-    "title": "Authentication information",
-    "text": "Allocation and management of authentication information (passwords, keys, tokens) is controlled, including guidance to users on handling it.",
-    "type": "summary"
   },
   "CSF:PR.AA-01": {
     "standard": "CSF",
@@ -429,34 +300,6 @@ const REFERENCES = {
     "text": "For password-based authentication:\n(a) Maintain a list of commonly-used, expected, or compromised passwords and update the list [Assignment: frequency] and when organizational passwords are suspected to have been compromised directly or indirectly;\n(b) Verify, when users create or update passwords, that the passwords are not found on the list of commonly-used, expected, or compromised passwords in IA-5(1)(a);\n(c) Transmit passwords only over cryptographically-protected channels;\n(d) Store passwords using an approved salted key derivation function, preferably using a keyed hash;\n(e) Require immediate selection of a new password upon account recovery;\n(f) Allow user selection of long passwords and passphrases, including spaces and all printable characters;\n(g) Employ automated tools to assist the user in selecting strong password authenticators; and\n(h) Enforce the following composition and complexity rules: [Assignment: composition and complexity rules].",
     "type": "official"
   },
-  "PCI:8.3.6": {
-    "standard": "PCI",
-    "control": "8.3.6",
-    "title": "Requirement 8.3.6",
-    "text": "Passwords used as an authentication factor have at least 12 characters (8 only if the system cannot support 12) and contain both numeric and alphabetic characters.",
-    "type": "summary"
-  },
-  "PCI:8.3.4": {
-    "standard": "PCI",
-    "control": "8.3.4",
-    "title": "Requirement 8.3.4",
-    "text": "Invalid authentication attempts are limited: lock-out after no more than 10 attempts, for at least 30 minutes or until the user's identity is confirmed.",
-    "type": "summary"
-  },
-  "PCI:8.2.8": {
-    "standard": "PCI",
-    "control": "8.2.8",
-    "title": "Requirement 8.2.8",
-    "text": "A session idle for more than 15 minutes requires the user to re-authenticate.",
-    "type": "summary"
-  },
-  "ISO:A.7.2": {
-    "standard": "ISO",
-    "control": "A.7.2",
-    "title": "Physical entry",
-    "text": "Secure areas are protected by appropriate entry controls and access points.",
-    "type": "summary"
-  },
   "CSF:PR.AA-06": {
     "standard": "CSF",
     "control": "PR.AA-06",
@@ -471,33 +314,12 @@ const REFERENCES = {
     "text": "a. Enforce physical access authorizations at [Assignment: entry and exit points] by:\n  1. Verifying individual access authorizations before granting access to the facility; and\n  2. Controlling ingress and egress to the facility using [Selection (one or more): {{ insert: param, pe-03_odp.03 }} ; guards];\nb. Maintain physical access audit logs for [Assignment: entry or exit points];\nc. Control access to areas within the facility designated as publicly accessible by implementing the following controls: [Assignment: physical access controls];\nd. Escort visitors and control visitor activity [Assignment: circumstances];\ne. Secure keys, combinations, and other physical access devices;\nf. Inventory [Assignment: physical access devices] every [Assignment: frequency] ; and\ng. Change combinations and keys [Assignment: organization-defined frequency] and/or when keys are lost, combinations are compromised, or when individuals possessing the keys or combinations are transferred or terminated.",
     "type": "official"
   },
-  "PCI:9.2.1.1": {
-    "standard": "PCI",
-    "control": "9.2.1.1",
-    "title": "Requirement 9.2.1.1",
-    "text": "Individual physical access to sensitive areas in the CDE is monitored with video cameras and/or physical access control mechanisms, and the data is reviewed and retained.",
-    "type": "summary"
-  },
   "53:IA-5(7)": {
     "standard": "53",
     "control": "IA-5(7)",
     "title": "No Embedded Unencrypted Static Authenticators",
     "text": "Ensure that unencrypted static authenticators are not embedded in applications or other forms of static storage.",
     "type": "official"
-  },
-  "PCI:8.6.2": {
-    "standard": "PCI",
-    "control": "8.6.2",
-    "title": "Requirement 8.6.2",
-    "text": "Passwords for application and system accounts that can be used interactively are not hard-coded in scripts, configuration files or custom source code.",
-    "type": "summary"
-  },
-  "ISO:A.8.22": {
-    "standard": "ISO",
-    "control": "A.8.22",
-    "title": "Segregation of networks",
-    "text": "Groups of information services, users and systems are segregated in the organization's networks.",
-    "type": "summary"
   },
   "CSF:PR.IR-01": {
     "standard": "CSF",
@@ -513,54 +335,12 @@ const REFERENCES = {
     "text": "a. Monitor and control communications at the external managed interfaces to the system and at key internal managed interfaces within the system;\nb. Implement subnetworks for publicly accessible system components that are [Selection: physically; logically] separated from internal organizational networks; and\nc. Connect to external networks or systems only through managed interfaces consisting of boundary protection devices arranged in accordance with an organizational security and privacy architecture.",
     "type": "official"
   },
-  "PCI:1.3.1": {
-    "standard": "PCI",
-    "control": "1.3.1",
-    "title": "Requirement 1.3.1",
-    "text": "Inbound traffic to the cardholder data environment (CDE) is limited to what is necessary; all other traffic is specifically denied.",
-    "type": "summary"
-  },
-  "PCI:1.2.7": {
-    "standard": "PCI",
-    "control": "1.2.7",
-    "title": "Requirement 1.2.7",
-    "text": "NSC configurations are reviewed at least once every six months to confirm they are still relevant and effective.",
-    "type": "summary"
-  },
-  "PCI:11.4.5": {
-    "standard": "PCI",
-    "control": "11.4.5",
-    "title": "Requirement 11.4.5",
-    "text": "Where segmentation isolates the CDE, segmentation controls are penetration-tested at least once every 12 months and after changes to them.",
-    "type": "summary"
-  },
-  "ISO:A.8.20": {
-    "standard": "ISO",
-    "control": "A.8.20",
-    "title": "Networks security",
-    "text": "Networks and network devices are secured, managed and controlled to protect information in systems and applications.",
-    "type": "summary"
-  },
   "53:IA-3": {
     "standard": "53",
     "control": "IA-3",
     "title": "Device Identification and Authentication",
     "text": "Uniquely identify and authenticate [Assignment: devices and/or types of devices] before establishing a [Selection (one or more): local; remote; network] connection.",
     "type": "official"
-  },
-  "PCI:2.2.1": {
-    "standard": "PCI",
-    "control": "2.2.1",
-    "title": "Requirement 2.2.1",
-    "text": "Configuration standards are developed, implemented and maintained for all system components, address known vulnerabilities and are consistent with industry-accepted hardening standards.",
-    "type": "summary"
-  },
-  "ISO:A.8.6": {
-    "standard": "ISO",
-    "control": "A.8.6",
-    "title": "Capacity management",
-    "text": "Resource use is monitored and adjusted in line with current and expected capacity requirements.",
-    "type": "summary"
   },
   "CSF:PR.IR-04": {
     "standard": "CSF",
@@ -576,40 +356,12 @@ const REFERENCES = {
     "text": "a. [Selection: protect against; limit] the effects of the following types of denial-of-service events: [Assignment: types of denial-of-service events] ; and\nb. Employ the following controls to achieve the denial-of-service objective: [Assignment: controls by type of denial-of-service event].",
     "type": "official"
   },
-  "PCI:6.4.2": {
-    "standard": "PCI",
-    "control": "6.4.2",
-    "title": "Requirement 6.4.2",
-    "text": "Public-facing web applications are protected by an automated technical solution (such as a web application firewall) that continually detects and prevents web-based attacks.",
-    "type": "summary"
-  },
-  "ISO:A.6.7": {
-    "standard": "ISO",
-    "control": "A.6.7",
-    "title": "Remote working",
-    "text": "Security measures protect information accessed, processed or stored when personnel work outside the organization's premises.",
-    "type": "summary"
-  },
   "53:AC-18(1)": {
     "standard": "53",
     "control": "AC-18(1)",
     "title": "Authentication and Encryption",
     "text": "Protect wireless access to the system using authentication of [Selection (one or more): users; devices] and encryption.",
     "type": "official"
-  },
-  "PCI:11.2.1": {
-    "standard": "PCI",
-    "control": "11.2.1",
-    "title": "Requirement 11.2.1",
-    "text": "Authorized and unauthorized wireless access points are managed: their presence is tested for and all are detected and identified at least every three months.",
-    "type": "summary"
-  },
-  "ISO:A.8.16": {
-    "standard": "ISO",
-    "control": "A.8.16",
-    "title": "Monitoring activities",
-    "text": "Networks, systems and applications are monitored for anomalous behaviour, and appropriate action is taken to evaluate potential incidents.",
-    "type": "summary"
   },
   "CSF:DE.CM-01": {
     "standard": "CSF",
@@ -625,20 +377,6 @@ const REFERENCES = {
     "text": "a. Monitor the system to detect:\n  1. Attacks and indicators of potential attacks in accordance with the following monitoring objectives: [Assignment: monitoring objectives] ; and\n  2. Unauthorized local, network, and remote connections;\nb. Identify unauthorized use of the system through the following techniques and methods: [Assignment: techniques and methods];\nc. Invoke internal monitoring capabilities or deploy monitoring devices:\n  1. Strategically within the system to collect organization-determined essential information; and\n  2. At ad hoc locations within the system to track specific types of transactions of interest to the organization;\nd. Analyze detected events and anomalies;\ne. Adjust the level of system monitoring activity when there is a change in risk to organizational operations and assets, individuals, other organizations, or the Nation;\nf. Obtain legal opinion regarding system monitoring activities; and\ng. Provide [Assignment: system monitoring information] to [Assignment: personnel or roles] [Selection (one or more): as needed; {{ insert: param, si-04_odp.06 }} ].",
     "type": "official"
   },
-  "PCI:11.5.1": {
-    "standard": "PCI",
-    "control": "11.5.1",
-    "title": "Requirement 11.5.1",
-    "text": "Intrusion-detection and/or intrusion-prevention techniques monitor traffic at the CDE perimeter and critical points, alert personnel, and are kept up to date.",
-    "type": "summary"
-  },
-  "ISO:A.5.9": {
-    "standard": "ISO",
-    "control": "A.5.9",
-    "title": "Inventory of information and other associated assets",
-    "text": "An inventory of information and associated assets, including their owners, is developed and kept up to date.",
-    "type": "summary"
-  },
   "CSF:ID.AM-01": {
     "standard": "CSF",
     "control": "ID.AM-01",
@@ -652,27 +390,6 @@ const REFERENCES = {
     "title": "System Component Inventory",
     "text": "a. Develop and document an inventory of system components that:\n  1. Accurately reflects the system;\n  2. Includes all components within the system;\n  3. Does not include duplicate accounting of components or components assigned to any other system;\n  4. Is at the level of granularity deemed necessary for tracking and reporting; and\n  5. Includes the following information to achieve system component accountability: [Assignment: information] ; and\nb. Review and update the system component inventory [Assignment: frequency].",
     "type": "official"
-  },
-  "PCI:12.5.1": {
-    "standard": "PCI",
-    "control": "12.5.1",
-    "title": "Requirement 12.5.1",
-    "text": "An inventory of in-scope system components, with a description of function/use, is maintained and kept current.",
-    "type": "summary"
-  },
-  "PCI:12.3.4": {
-    "standard": "PCI",
-    "control": "12.3.4",
-    "title": "Requirement 12.3.4",
-    "text": "Hardware and software technologies in use are reviewed at least once every 12 months, including vendor support and end-of-life plans.",
-    "type": "summary"
-  },
-  "ISO:A.8.8": {
-    "standard": "ISO",
-    "control": "A.8.8",
-    "title": "Management of technical vulnerabilities",
-    "text": "Information about technical vulnerabilities is obtained, exposure is evaluated and appropriate measures are taken.",
-    "type": "summary"
   },
   "CSF:ID.RA-01": {
     "standard": "CSF",
@@ -688,34 +405,6 @@ const REFERENCES = {
     "text": "a. Monitor and scan for vulnerabilities in the system and hosted applications [Assignment: organization-defined frequency and/or randomly in accordance with organization-defined process] and when new vulnerabilities potentially affecting the system are identified and reported;\nb. Employ vulnerability monitoring tools and techniques that facilitate interoperability among tools and automate parts of the vulnerability management process by using standards for:\n  1. Enumerating platforms, software flaws, and improper configurations;\n  2. Formatting checklists and test procedures; and\n  3. Measuring vulnerability impact;\nc. Analyze vulnerability scan reports and results from vulnerability monitoring;\nd. Remediate legitimate vulnerabilities [Assignment: response times] in accordance with an organizational assessment of risk;\ne. Share information obtained from the vulnerability monitoring process and control assessments with [Assignment: personnel or roles] to help eliminate similar vulnerabilities in other systems; and\nf. Employ vulnerability monitoring tools that include the capability to readily update the vulnerabilities to be scanned.",
     "type": "official"
   },
-  "PCI:6.3.3": {
-    "standard": "PCI",
-    "control": "6.3.3",
-    "title": "Requirement 6.3.3",
-    "text": "Applicable security patches are installed: patches for critical vulnerabilities within one month of release, others within a time frame the entity defines.",
-    "type": "summary"
-  },
-  "PCI:11.3.1": {
-    "standard": "PCI",
-    "control": "11.3.1",
-    "title": "Requirement 11.3.1",
-    "text": "Internal vulnerability scans run at least once every three months; high-risk and critical findings are resolved and rescanned.",
-    "type": "summary"
-  },
-  "PCI:11.3.2": {
-    "standard": "PCI",
-    "control": "11.3.2",
-    "title": "Requirement 11.3.2",
-    "text": "External vulnerability scans run at least once every three months by a PCI SSC Approved Scanning Vendor, with rescans until passing.",
-    "type": "summary"
-  },
-  "ISO:A.8.9": {
-    "standard": "ISO",
-    "control": "A.8.9",
-    "title": "Configuration management",
-    "text": "Configurations, including security configurations, of hardware, software, services and networks are established, documented, implemented, monitored and reviewed.",
-    "type": "summary"
-  },
   "CSF:PR.PS-01": {
     "standard": "CSF",
     "control": "PR.PS-01",
@@ -730,54 +419,12 @@ const REFERENCES = {
     "text": "a. Establish and document configuration settings for components employed within the system that reflect the most restrictive mode consistent with operational requirements using [Assignment: common secure configurations];\nb. Implement the configuration settings;\nc. Identify, document, and approve any deviations from established configuration settings for [Assignment: system components] based on [Assignment: operational requirements] ; and\nd. Monitor and control changes to the configuration settings in accordance with organizational policies and procedures.",
     "type": "official"
   },
-  "PCI:2.2.2": {
-    "standard": "PCI",
-    "control": "2.2.2",
-    "title": "Requirement 2.2.2",
-    "text": "Vendor default accounts are managed: default passwords are changed if the account is used; otherwise the account is removed or disabled.",
-    "type": "summary"
-  },
-  "ISO:A.8.29": {
-    "standard": "ISO",
-    "control": "A.8.29",
-    "title": "Security testing in development and acceptance",
-    "text": "Security testing processes are defined and implemented in the development life cycle.",
-    "type": "summary"
-  },
   "53:CA-8": {
     "standard": "53",
     "control": "CA-8",
     "title": "Penetration Testing",
     "text": "Conduct penetration testing [Assignment: frequency] on [Assignment: system(s) or system components].",
     "type": "official"
-  },
-  "PCI:11.4.2": {
-    "standard": "PCI",
-    "control": "11.4.2",
-    "title": "Requirement 11.4.2",
-    "text": "Internal penetration testing is performed at least once every 12 months and after significant changes, and exploitable findings are corrected and retested.",
-    "type": "summary"
-  },
-  "PCI:11.4.3": {
-    "standard": "PCI",
-    "control": "11.4.3",
-    "title": "Requirement 11.4.3",
-    "text": "External penetration testing is performed at least once every 12 months and after significant changes, and exploitable findings are corrected and retested.",
-    "type": "summary"
-  },
-  "PCI:6.2.4": {
-    "standard": "PCI",
-    "control": "6.2.4",
-    "title": "Requirement 6.2.4",
-    "text": "Software engineering techniques prevent or mitigate common attacks in bespoke and custom software (for example injection, data-structure, cryptographic-misuse, business-logic and access-control-bypass attacks).",
-    "type": "summary"
-  },
-  "ISO:A.8.7": {
-    "standard": "ISO",
-    "control": "A.8.7",
-    "title": "Protection against malware",
-    "text": "Protection against malware is implemented and supported by appropriate user awareness.",
-    "type": "summary"
   },
   "53:SI-3": {
     "standard": "53",
@@ -793,34 +440,6 @@ const REFERENCES = {
     "text": "(a) Identify [Assignment: software programs];\n(b) Employ a deny-all, permit-by-exception policy to allow the execution of authorized software programs on the system; and\n(c) Review and update the list of authorized software programs [Assignment: frequency].",
     "type": "official"
   },
-  "PCI:5.2.1": {
-    "standard": "PCI",
-    "control": "5.2.1",
-    "title": "Requirement 5.2.1",
-    "text": "An anti-malware solution is deployed on all system components, except those that periodic evaluations show are not at risk from malware.",
-    "type": "summary"
-  },
-  "PCI:5.2.3": {
-    "standard": "PCI",
-    "control": "5.2.3",
-    "title": "Requirement 5.2.3",
-    "text": "System components judged not at risk from malware are re-evaluated periodically.",
-    "type": "summary"
-  },
-  "PCI:5.3.1": {
-    "standard": "PCI",
-    "control": "5.3.1",
-    "title": "Requirement 5.3.1",
-    "text": "The anti-malware solution is kept current through automatic updates.",
-    "type": "summary"
-  },
-  "ISO:A.8.24": {
-    "standard": "ISO",
-    "control": "A.8.24",
-    "title": "Use of cryptography",
-    "text": "Rules for the effective use of cryptography, including cryptographic key management, are defined and implemented.",
-    "type": "summary"
-  },
   "53:SC-28(1)": {
     "standard": "53",
     "control": "SC-28(1)",
@@ -828,68 +447,12 @@ const REFERENCES = {
     "text": "Implement cryptographic mechanisms to prevent unauthorized disclosure and modification of the following information at rest on [Assignment: system components or media]: [Assignment: information].",
     "type": "official"
   },
-  "PCI:3.2.1": {
-    "standard": "PCI",
-    "control": "3.2.1",
-    "title": "Requirement 3.2.1",
-    "text": "Account data storage is kept to a minimum through retention and disposal policies, including a periodic (at least quarterly) process to securely delete data beyond its retention period.",
-    "type": "summary"
-  },
-  "PCI:3.3.1": {
-    "standard": "PCI",
-    "control": "3.3.1",
-    "title": "Requirement 3.3.1",
-    "text": "Sensitive authentication data (full track, card verification code, PIN/PIN block) is not stored after authorization, even if encrypted, and is rendered unrecoverable once authorization completes.",
-    "type": "summary"
-  },
-  "PCI:3.5.1": {
-    "standard": "PCI",
-    "control": "3.5.1",
-    "title": "Requirement 3.5.1",
-    "text": "PAN is rendered unreadable anywhere it is stored, using keyed one-way hashes of the entire PAN, truncation, index tokens, or strong cryptography with associated key management.",
-    "type": "summary"
-  },
-  "PCI:3.5.1.2": {
-    "standard": "PCI",
-    "control": "3.5.1.2",
-    "title": "Requirement 3.5.1.2",
-    "text": "Disk- or partition-level encryption may render PAN unreadable only on removable media, or when complemented by another mechanism that meets Requirement 3.5.1.",
-    "type": "summary"
-  },
-  "ISO:A.8.11": {
-    "standard": "ISO",
-    "control": "A.8.11",
-    "title": "Data masking",
-    "text": "Data masking is used in line with the access control policy, business requirements and applicable law.",
-    "type": "summary"
-  },
   "53:SA-3(2)": {
     "standard": "53",
     "control": "SA-3(2)",
     "title": "Use of Live or Operational Data",
     "text": "(a) Approve, document, and control the use of live data in preproduction environments for the system, system component, or system service; and\n(b) Protect preproduction environments for the system, system component, or system service at the same impact or classification level as any live data in use within the preproduction environments.",
     "type": "official"
-  },
-  "PCI:3.4.1": {
-    "standard": "PCI",
-    "control": "3.4.1",
-    "title": "Requirement 3.4.1",
-    "text": "PAN is masked when displayed so that, at most, the BIN and last four digits are visible, except to personnel with a documented legitimate business need.",
-    "type": "summary"
-  },
-  "PCI:6.5.5": {
-    "standard": "PCI",
-    "control": "6.5.5",
-    "title": "Requirement 6.5.5",
-    "text": "Live PANs are not used in pre-production environments unless those environments are in the CDE and fully protected.",
-    "type": "summary"
-  },
-  "PCI:6.5.6": {
-    "standard": "PCI",
-    "control": "6.5.6",
-    "title": "Requirement 6.5.6",
-    "text": "Test data and test accounts are removed from system components before the system goes into production.",
-    "type": "summary"
   },
   "CSF:PR.DS-01": {
     "standard": "CSF",
@@ -912,47 +475,12 @@ const REFERENCES = {
     "text": "a. Determine the [Assignment: cryptographic uses] ; and\nb. Implement the following types of cryptography required for each specified cryptographic use: [Assignment: types of cryptography].",
     "type": "official"
   },
-  "ISO:A.7.14": {
-    "standard": "ISO",
-    "control": "A.7.14",
-    "title": "Secure disposal or re-use of equipment",
-    "text": "Equipment containing storage media is checked so that sensitive data and licensed software are removed or securely overwritten before disposal or re-use.",
-    "type": "summary"
-  },
-  "ISO:A.8.10": {
-    "standard": "ISO",
-    "control": "A.8.10",
-    "title": "Information deletion",
-    "text": "Information stored in systems, devices or other media is deleted when no longer required.",
-    "type": "summary"
-  },
   "53:MP-6": {
     "standard": "53",
     "control": "MP-6",
     "title": "Media Sanitization",
     "text": "a. Sanitize [Assignment: organization-defined system media] prior to disposal, release out of organizational control, or release for reuse using [Assignment: organization-defined sanitization techniques and procedures] ; and\nb. Employ sanitization mechanisms with the strength and integrity commensurate with the security category or classification of the information.",
     "type": "official"
-  },
-  "PCI:9.4.7": {
-    "standard": "PCI",
-    "control": "9.4.7",
-    "title": "Requirement 9.4.7",
-    "text": "Electronic media with cardholder data are destroyed or rendered unrecoverable when no longer needed for business or legal reasons.",
-    "type": "summary"
-  },
-  "PCI:9.4.6": {
-    "standard": "PCI",
-    "control": "9.4.6",
-    "title": "Requirement 9.4.6",
-    "text": "Hard-copy materials with cardholder data are destroyed (for example cross-cut shredding) when no longer needed for business or legal reasons.",
-    "type": "summary"
-  },
-  "ISO:A.8.12": {
-    "standard": "ISO",
-    "control": "A.8.12",
-    "title": "Data leakage prevention",
-    "text": "Data leakage prevention measures are applied to systems, networks and devices that process, store or transmit sensitive information.",
-    "type": "summary"
   },
   "CSF:PR.DS-02": {
     "standard": "CSF",
@@ -968,33 +496,12 @@ const REFERENCES = {
     "text": "(a) Prevent the exfiltration of information; and\n(b) Conduct exfiltration tests [Assignment: frequency].",
     "type": "official"
   },
-  "PCI:12.10.7": {
-    "standard": "PCI",
-    "control": "12.10.7",
-    "title": "Requirement 12.10.7",
-    "text": "Incident response procedures are initiated whenever stored PAN is found anywhere it is not expected.",
-    "type": "summary"
-  },
   "53:SC-8(1)": {
     "standard": "53",
     "control": "SC-8(1)",
     "title": "Cryptographic Protection",
     "text": "Implement cryptographic mechanisms to [Selection (one or more): prevent unauthorized disclosure of information; detect changes to information] during transmission.",
     "type": "official"
-  },
-  "PCI:4.2.1": {
-    "standard": "PCI",
-    "control": "4.2.1",
-    "title": "Requirement 4.2.1",
-    "text": "Strong cryptography protects PAN over open, public networks: only trusted keys and certificates are accepted, certificates are checked for expiry and revocation, only secure protocol versions are supported (no fallback), and encryption strength fits the method.",
-    "type": "summary"
-  },
-  "PCI:12.3.3": {
-    "standard": "PCI",
-    "control": "12.3.3",
-    "title": "Requirement 12.3.3",
-    "text": "Cryptographic cipher suites and protocols in use are documented and reviewed at least once every 12 months.",
-    "type": "summary"
   },
   "53:SC-17": {
     "standard": "53",
@@ -1003,54 +510,12 @@ const REFERENCES = {
     "text": "a. Issue public key certificates under an [Assignment: certificate policy] or obtain public key certificates from an approved service provider; and\nb. Include only approved trust anchors in trust stores or certificate stores managed by the organization.",
     "type": "official"
   },
-  "PCI:4.2.1.1": {
-    "standard": "PCI",
-    "control": "4.2.1.1",
-    "title": "Requirement 4.2.1.1",
-    "text": "An inventory of the entity's trusted keys and certificates used to protect PAN in transmission is maintained.",
-    "type": "summary"
-  },
   "53:SC-12": {
     "standard": "53",
     "control": "SC-12",
     "title": "Cryptographic Key Establishment and Management",
     "text": "Establish and manage cryptographic keys when cryptography is employed within the system in accordance with the following key management requirements: [Assignment: requirements].",
     "type": "official"
-  },
-  "PCI:3.6.1": {
-    "standard": "PCI",
-    "control": "3.6.1",
-    "title": "Requirement 3.6.1",
-    "text": "Procedures protect keys used for stored account data: access limited to the fewest custodians, key-encrypting keys at least as strong as data-encrypting keys and stored separately, keys kept in the fewest possible locations.",
-    "type": "summary"
-  },
-  "PCI:3.7.1": {
-    "standard": "PCI",
-    "control": "3.7.1",
-    "title": "Requirement 3.7.1",
-    "text": "Key-management procedures cover the generation of strong cryptographic keys.",
-    "type": "summary"
-  },
-  "PCI:3.7.4": {
-    "standard": "PCI",
-    "control": "3.7.4",
-    "title": "Requirement 3.7.4",
-    "text": "Key-management procedures cover changing keys at the end of their defined cryptoperiod.",
-    "type": "summary"
-  },
-  "PCI:3.7.6": {
-    "standard": "PCI",
-    "control": "3.7.6",
-    "title": "Requirement 3.7.6",
-    "text": "Manual clear-text key-management operations are performed under split knowledge and dual control.",
-    "type": "summary"
-  },
-  "ISO:A.5.14": {
-    "standard": "ISO",
-    "control": "A.5.14",
-    "title": "Information transfer",
-    "text": "Rules, procedures or agreements are in place for every type of information transfer, inside the organization and with other parties.",
-    "type": "summary"
   },
   "53:AU-10": {
     "standard": "53",
@@ -1059,13 +524,6 @@ const REFERENCES = {
     "text": "Provide irrefutable evidence that an individual (or process acting on behalf of an individual) has performed [Assignment: actions].",
     "type": "official"
   },
-  "ISO:A.8.21": {
-    "standard": "ISO",
-    "control": "A.8.21",
-    "title": "Security of network services",
-    "text": "Security mechanisms, service levels and requirements of network services are identified, implemented and monitored.",
-    "type": "summary"
-  },
   "53:AC-17(2)": {
     "standard": "53",
     "control": "AC-17(2)",
@@ -1073,54 +531,12 @@ const REFERENCES = {
     "text": "Implement cryptographic mechanisms to protect the confidentiality and integrity of remote access sessions.",
     "type": "official"
   },
-  "ISO:A.8.15": {
-    "standard": "ISO",
-    "control": "A.8.15",
-    "title": "Logging",
-    "text": "Logs recording activities, exceptions, faults and other relevant events are produced, stored, protected and analysed.",
-    "type": "summary"
-  },
-  "ISO:A.8.17": {
-    "standard": "ISO",
-    "control": "A.8.17",
-    "title": "Clock synchronization",
-    "text": "Clocks of information processing systems are synchronized to approved time sources.",
-    "type": "summary"
-  },
   "53:AU-9": {
     "standard": "53",
     "control": "AU-9",
     "title": "Protection of Audit Information",
     "text": "a. Protect audit information and audit logging tools from unauthorized access, modification, and deletion; and\nb. Alert [Assignment: personnel or roles] upon detection of unauthorized access, modification, or deletion of audit information.",
     "type": "official"
-  },
-  "PCI:10.4.1": {
-    "standard": "PCI",
-    "control": "10.4.1",
-    "title": "Requirement 10.4.1",
-    "text": "Security events and logs of CDE and critical components are reviewed at least once daily.",
-    "type": "summary"
-  },
-  "PCI:10.5.1": {
-    "standard": "PCI",
-    "control": "10.5.1",
-    "title": "Requirement 10.5.1",
-    "text": "Audit log history is retained for at least 12 months, with at least the most recent three months immediately available for analysis.",
-    "type": "summary"
-  },
-  "PCI:10.6.1": {
-    "standard": "PCI",
-    "control": "10.6.1",
-    "title": "Requirement 10.6.1",
-    "text": "System clocks are synchronized using time-synchronization technology.",
-    "type": "summary"
-  },
-  "ISO:A.8.18": {
-    "standard": "ISO",
-    "control": "A.8.18",
-    "title": "Use of privileged utility programs",
-    "text": "Utility programs able to override system and application controls are restricted and tightly controlled.",
-    "type": "summary"
   },
   "CSF:PR.DS-10": {
     "standard": "CSF",
@@ -1143,13 +559,6 @@ const REFERENCES = {
     "text": "Maintain a separate execution domain for each executing system process.",
     "type": "official"
   },
-  "ISO:A.8.27": {
-    "standard": "ISO",
-    "control": "A.8.27",
-    "title": "Secure system architecture and engineering principles",
-    "text": "Principles for engineering secure systems are established, documented, maintained and applied to all development activities.",
-    "type": "summary"
-  },
   "53:SC-4": {
     "standard": "53",
     "control": "SC-4",
@@ -1157,40 +566,12 @@ const REFERENCES = {
     "text": "Prevent unauthorized and unintended information transfer via shared system resources.",
     "type": "official"
   },
-  "ISO:A.8.26": {
-    "standard": "ISO",
-    "control": "A.8.26",
-    "title": "Application security requirements",
-    "text": "Security requirements are identified, specified and approved when developing or acquiring applications.",
-    "type": "summary"
-  },
   "53:SI-7": {
     "standard": "53",
     "control": "SI-7",
     "title": "Software, Firmware, and Information Integrity",
     "text": "a. Employ integrity verification tools to detect unauthorized changes to the following software, firmware, and information: [Assignment: organization-defined software, firmware, and information] ; and\nb. Take the following actions when unauthorized changes to the software, firmware, and information are detected: [Assignment: organization-defined actions].",
     "type": "official"
-  },
-  "PCI:6.4.3": {
-    "standard": "PCI",
-    "control": "6.4.3",
-    "title": "Requirement 6.4.3",
-    "text": "Every payment-page script executed in the consumer's browser is authorized, has its integrity assured, and is listed in an inventory with a written justification.",
-    "type": "summary"
-  },
-  "PCI:11.6.1": {
-    "standard": "PCI",
-    "control": "11.6.1",
-    "title": "Requirement 11.6.1",
-    "text": "A change- and tamper-detection mechanism alerts personnel to unauthorized modification of security-impacting HTTP headers and script contents of payment pages as received by the consumer browser.",
-    "type": "summary"
-  },
-  "ISO:A.5.24": {
-    "standard": "ISO",
-    "control": "A.5.24",
-    "title": "Information security incident management planning and preparation",
-    "text": "Incident management is planned and prepared by defining, establishing and communicating processes, roles and responsibilities.",
-    "type": "summary"
   },
   "CSF:RS.MA-01": {
     "standard": "CSF",
@@ -1205,34 +586,6 @@ const REFERENCES = {
     "title": "Incident Response Plan",
     "text": "a. Develop an incident response plan that:\n  1. Provides the organization with a roadmap for implementing its incident response capability;\n  2. Describes the structure and organization of the incident response capability;\n  3. Provides a high-level approach for how the incident response capability fits into the overall organization;\n  4. Meets the unique requirements of the organization, which relate to mission, size, structure, and functions;\n  5. Defines reportable incidents;\n  6. Provides metrics for measuring the incident response capability within the organization;\n  7. Defines the resources and management support needed to effectively maintain and mature an incident response capability;\n  8. Addresses the sharing of incident information;\n  9. Is reviewed and approved by [Assignment: personnel or roles] [Assignment: frequency] ; and\n  10. Explicitly designates responsibility for incident response to [Assignment: entities, personnel, or roles].\nb. Distribute copies of the incident response plan to [Assignment: incident response personnel];\nc. Update the incident response plan to address system and organizational changes or problems encountered during plan implementation, execution, or testing;\nd. Communicate incident response plan changes to [Assignment: organization-defined incident response personnel (identified by name and/or by role) and organizational elements] ; and\ne. Protect the incident response plan from unauthorized disclosure and modification.",
     "type": "official"
-  },
-  "PCI:12.10.1": {
-    "standard": "PCI",
-    "control": "12.10.1",
-    "title": "Requirement 12.10.1",
-    "text": "An incident response plan is ready to activate, covering roles, communication (including payment brands and acquirers), response procedures, business recovery and continuity, backups, legal reporting and critical components.",
-    "type": "summary"
-  },
-  "PCI:12.10.2": {
-    "standard": "PCI",
-    "control": "12.10.2",
-    "title": "Requirement 12.10.2",
-    "text": "The incident response plan is reviewed, updated and tested at least once every 12 months.",
-    "type": "summary"
-  },
-  "PCI:12.10.3": {
-    "standard": "PCI",
-    "control": "12.10.3",
-    "title": "Requirement 12.10.3",
-    "text": "Specific personnel are designated to be available 24/7 to respond to suspected or confirmed incidents.",
-    "type": "summary"
-  },
-  "ISO:A.8.13": {
-    "standard": "ISO",
-    "control": "A.8.13",
-    "title": "Information backup",
-    "text": "Backup copies of information, software and systems are maintained and regularly tested according to an agreed backup policy.",
-    "type": "summary"
   },
   "CSF:RC.RP-03": {
     "standard": "CSF",
@@ -1255,20 +608,6 @@ const REFERENCES = {
     "text": "Test backup information [Assignment: organization-defined frequency] to verify media reliability and information integrity.",
     "type": "official"
   },
-  "PCI:9.4.1.1": {
-    "standard": "PCI",
-    "control": "9.4.1.1",
-    "title": "Requirement 9.4.1.1",
-    "text": "Offline media backups containing cardholder data are stored in a secure location.",
-    "type": "summary"
-  },
-  "ISO:A.5.30": {
-    "standard": "ISO",
-    "control": "A.5.30",
-    "title": "ICT readiness for business continuity",
-    "text": "ICT readiness is planned, implemented, maintained and tested based on business continuity objectives and ICT continuity requirements.",
-    "type": "summary"
-  },
   "CSF:RC.RP-01": {
     "standard": "CSF",
     "control": "RC.RP-01",
@@ -1290,13 +629,6 @@ const REFERENCES = {
     "text": "a. Establish an alternate processing site, including necessary agreements to permit the transfer and resumption of [Assignment: system operations] for essential mission and business functions within [Assignment: time period] when the primary processing capabilities are unavailable;\nb. Make available at the alternate processing site, the equipment and supplies required to transfer and resume operations or put contracts in place to support delivery to the site within the organization-defined time period for transfer and resumption; and\nc. Provide controls at the alternate processing site that are equivalent to those at the primary site.",
     "type": "official"
   },
-  "ISO:A.5.28": {
-    "standard": "ISO",
-    "control": "A.5.28",
-    "title": "Collection of evidence",
-    "text": "Procedures exist to identify, collect, acquire and preserve evidence related to security events.",
-    "type": "summary"
-  },
   "CSF:RS.AN-03": {
     "standard": "CSF",
     "control": "RS.AN-03",
@@ -1310,20 +642,6 @@ const REFERENCES = {
     "title": "Incident Handling",
     "text": "a. Implement an incident handling capability for incidents that is consistent with the incident response plan and includes preparation, detection and analysis, containment, eradication, and recovery;\nb. Coordinate incident handling activities with contingency planning activities;\nc. Incorporate lessons learned from ongoing incident handling activities into incident response procedures, training, and testing, and implement the resulting changes accordingly; and\nd. Ensure the rigor, intensity, scope, and results of incident handling activities are comparable and predictable across the organization.",
     "type": "official"
-  },
-  "PCI:12.10.6": {
-    "standard": "PCI",
-    "control": "12.10.6",
-    "title": "Requirement 12.10.6",
-    "text": "The incident response plan is updated with lessons learned and industry developments.",
-    "type": "summary"
-  },
-  "ISO:A.5.20": {
-    "standard": "ISO",
-    "control": "A.5.20",
-    "title": "Addressing information security within supplier agreements",
-    "text": "Relevant security requirements are established and agreed with each supplier according to the type of relationship.",
-    "type": "summary"
   },
   "CSF:GV.SC-05": {
     "standard": "CSF",
@@ -1339,27 +657,6 @@ const REFERENCES = {
     "text": "Assess and review the supply chain-related risks associated with suppliers or contractors and the system, system component, or system service they provide [Assignment: frequency].",
     "type": "official"
   },
-  "PCI:12.8.2": {
-    "standard": "PCI",
-    "control": "12.8.2",
-    "title": "Requirement 12.8.2",
-    "text": "Written agreements with TPSPs include their acknowledgement of responsibility for the security of the account data they handle or could affect.",
-    "type": "summary"
-  },
-  "PCI:12.8.3": {
-    "standard": "PCI",
-    "control": "12.8.3",
-    "title": "Requirement 12.8.3",
-    "text": "An established process, including proper due diligence before engagement, is used to engage TPSPs.",
-    "type": "summary"
-  },
-  "ISO:A.5.22": {
-    "standard": "ISO",
-    "control": "A.5.22",
-    "title": "Monitoring, review and change management of supplier services",
-    "text": "Suppliers' security practices and service delivery are regularly monitored, reviewed, evaluated, and changes to them are managed.",
-    "type": "summary"
-  },
   "CSF:GV.SC-07": {
     "standard": "CSF",
     "control": "GV.SC-07",
@@ -1374,27 +671,6 @@ const REFERENCES = {
     "text": "a. Require that providers of external system services comply with organizational security and privacy requirements and employ the following controls: [Assignment: controls];\nb. Define and document organizational oversight and user roles and responsibilities with regard to external system services; and\nc. Employ the following processes, methods, and techniques to monitor control compliance by external service providers on an ongoing basis: [Assignment: processes, methods, and techniques].",
     "type": "official"
   },
-  "PCI:12.8.4": {
-    "standard": "PCI",
-    "control": "12.8.4",
-    "title": "Requirement 12.8.4",
-    "text": "A program monitors each TPSP's PCI DSS compliance status at least once every 12 months.",
-    "type": "summary"
-  },
-  "PCI:12.8.5": {
-    "standard": "PCI",
-    "control": "12.8.5",
-    "title": "Requirement 12.8.5",
-    "text": "Records show which requirements each TPSP manages, which the entity manages, and which are shared.",
-    "type": "summary"
-  },
-  "ISO:A.5.21": {
-    "standard": "ISO",
-    "control": "A.5.21",
-    "title": "Managing information security in the ICT supply chain",
-    "text": "Processes are defined and implemented to manage security risks in the supply chain of ICT products and services.",
-    "type": "summary"
-  },
   "CSF:ID.RA-09": {
     "standard": "CSF",
     "control": "ID.RA-09",
@@ -1408,13 +684,6 @@ const REFERENCES = {
     "title": "Code Authentication",
     "text": "Implement cryptographic mechanisms to authenticate the following software or firmware components prior to installation: [Assignment: software or firmware components].",
     "type": "official"
-  },
-  "PCI:6.3.2": {
-    "standard": "PCI",
-    "control": "6.3.2",
-    "title": "Requirement 6.3.2",
-    "text": "An inventory of bespoke and custom software and its third-party components is maintained to support vulnerability and patch management.",
-    "type": "summary"
   }
 };
 
@@ -1429,10 +698,8 @@ const ITEMS = [
       "GRC"
     ],
     "refs": [
-      "ISO:6.1.2",
       "CSF:ID.RA-05",
-      "53:RA-3",
-      "PCI:12.3.1"
+      "53:RA-3"
     ],
     "tldr": "The bank finds, scores and handles its risks based on a risk level the board approved.",
     "question": "Do you do a written cyber risk assessment at least once a year and after big changes? Do you score each risk by likelihood and impact and compare it to the risk level the board accepts? Does every risk have an owner and a decision (avoid, accept, transfer or reduce)?",
@@ -1440,7 +707,7 @@ const ITEMS = [
       "Ask for the risk register. Each risk should list the asset, threat, weakness, likelihood, impact, owner, decision and due date.",
       "See if there is a signed risk appetite statement, and if every accepted risk was approved by someone allowed to approve it.",
       "Pick 3 risks marked as reduced and follow each one to a working control with proof.",
-      "For every PCI DSS requirement where the bank chose its own frequency, there should be a written risk analysis.",
+      "For every control where the bank chose its own check frequency (for example log reviews or access reviews), there should be a written risk analysis that explains the choice.",
       "Improvement: for the top 10 risks, estimate the yearly loss (cost of one incident times how often it may happen in a year), so the bank can compare the cost of a control with the cost of a breach."
     ],
     "evidence": [
@@ -1458,7 +725,7 @@ const ITEMS = [
         "اطلب سجل المخاطر. يجب أن يذكر كل خطر: الأصل، التهديد، نقطة الضعف، الاحتمالية، الأثر، المالك، القرار وتاريخ الاستحقاق.",
         "تحقق من وجود بيان موقّع لشهية المخاطر، ومن أن كل خطر مقبول وافق عليه شخص مخوّل بذلك.",
         "اختر 3 مخاطر مصنفة على أنها تم تخفيضها، وتتبّع كل واحد منها حتى ضابط رقابي يعمل مع إثبات.",
-        "لكل متطلب في PCI DSS اختار البنك فيه تكراره بنفسه، يجب وجود تحليل مخاطر مكتوب.",
+        "لكل ضابط اختار البنك تكرار فحصه بنفسه (مثل مراجعة السجلات أو مراجعة الصلاحيات)، يجب وجود تحليل مخاطر مكتوب يشرح هذا الاختيار.",
         "لأعلى 10 مخاطر، قدّر الخسارة السنوية (تكلفة الحادث الواحد مضروبة في عدد مرات حدوثه المحتملة في السنة)، حتى يقارن البنك تكلفة الضابط الرقابي بتكلفة الاختراق."
       ],
       "evidence": [
@@ -1476,7 +743,7 @@ const ITEMS = [
         "Fordern Sie das Risikoregister an. Jedes Risiko sollte Asset, Bedrohung, Schwachstelle, Wahrscheinlichkeit, Auswirkung, Verantwortlichen, Entscheidung und Fälligkeitsdatum enthalten.",
         "Prüfen Sie, ob es eine unterschriebene Risikoappetit-Erklärung gibt und ob jedes akzeptierte Risiko von einer dazu berechtigten Person genehmigt wurde.",
         "Wählen Sie 3 als reduziert markierte Risiken und verfolgen Sie jedes bis zu einer funktionierenden Kontrolle mit Nachweis.",
-        "Für jede PCI-DSS-Anforderung, bei der die Bank die Häufigkeit selbst festgelegt hat, sollte eine schriftliche Risikoanalyse vorliegen.",
+        "Für jede Kontrolle, bei der die Bank die Prüfhäufigkeit selbst festgelegt hat (z. B. Log- oder Zugriffsprüfungen), sollte eine schriftliche Risikoanalyse vorliegen, die die Wahl begründet.",
         "Für die 10 größten Risiken den jährlichen Verlust schätzen (Kosten eines Vorfalls mal erwartete Häufigkeit pro Jahr), damit die Bank die Kosten einer Kontrolle mit den Kosten eines Angriffs vergleichen kann."
       ],
       "evidence": [
@@ -1499,18 +766,15 @@ const ITEMS = [
       "CISO"
     ],
     "refs": [
-      "ISO:A.5.12",
       "CSF:ID.AM-07",
-      "53:CM-12",
-      "PCI:1.2.4",
-      "PCI:12.5.2"
+      "53:CM-12"
     ],
-    "tldr": "The bank knows what sensitive data it has, where it goes, and what is in PCI scope.",
-    "question": "Can you show us how you classify data, and an up-to-date diagram of how card and customer data is created, stored, used, shared, archived and deleted across all channels? When did you last confirm your PCI DSS scope?",
+    "tldr": "The bank knows what sensitive data it has, where it goes, and which systems handle card data.",
+    "question": "Can you show us how you classify data, and an up-to-date diagram of how card and customer data is created, stored, used, shared, archived and deleted across all channels? When did you last confirm which systems store, process or send card data?",
     "actions": [
       "Get the data flow diagrams for every channel (mobile app, branches and ATMs, card switch, SWIFT, cloud) and compare each flow with what the network team actually sees.",
       "Data levels (Public, Internal, Confidential, Restricted) should be defined and used on databases, file shares and backups.",
-      "Confirm that PCI DSS scope was written down and confirmed in the last 12 months and after every big change.",
+      "Confirm that the list of systems that store, process or send card data was written down and confirmed in the last 12 months and after every big change.",
       "Ask for the last scan that looks for card numbers in the wrong places, like file shares, old emails and app logs.",
       "Improvement: link each data level to a control for every stage of its life, from creation to deletion, so keeping and deleting data happens automatically."
     ],
@@ -1523,12 +787,12 @@ const ITEMS = [
     "justification": "You can't protect data you can't find. Forgotten copies of card data make a breach bigger and the audit wider. Clear data flows also show where data must be encrypted while it moves.",
     "presenter": 1,
     "ar": {
-      "tldr": "يعرف البنك ما لديه من بيانات حساسة، وأين تنتقل، وما الذي يقع ضمن نطاق PCI.",
-      "question": "هل يمكنكم أن تُرونا كيف تصنفون البيانات، ومخططًا محدّثًا لكيفية إنشاء بيانات البطاقات والعملاء وتخزينها واستخدامها ومشاركتها وأرشفتها وحذفها عبر كل القنوات؟ متى أكدتم نطاق PCI DSS آخر مرة؟",
+      "tldr": "يعرف البنك ما لديه من بيانات حساسة، وأين تنتقل، وما الأنظمة التي تتعامل مع بيانات البطاقات.",
+      "question": "هل يمكنكم أن تُرونا كيف تصنفون البيانات، ومخططًا محدّثًا لكيفية إنشاء بيانات البطاقات والعملاء وتخزينها واستخدامها ومشاركتها وأرشفتها وحذفها عبر كل القنوات؟ متى أكدتم آخر مرة ما الأنظمة التي تخزّن بيانات البطاقات أو تعالجها أو ترسلها؟",
       "actions": [
         "احصل على مخططات تدفق البيانات لكل قناة (تطبيق الموبايل، الفروع وأجهزة الصراف الآلي، محوّل البطاقات، SWIFT، السحابة) وقارن كل تدفق بما يراه فريق الشبكات فعليًا.",
         "يجب تعريف مستويات البيانات (عام، داخلي، سري، مقيّد) وتطبيقها على قواعد البيانات ومجلدات المشاركة والنسخ الاحتياطية.",
-        "تأكد من أن نطاق PCI DSS موثّق ومؤكَّد خلال آخر 12 شهرًا وبعد كل تغيير كبير.",
+        "تأكد من أن قائمة الأنظمة التي تخزّن بيانات البطاقات أو تعالجها أو ترسلها موثّقة ومؤكَّدة خلال آخر 12 شهرًا وبعد كل تغيير كبير.",
         "اطلب آخر فحص يبحث عن أرقام البطاقات في أماكن خاطئة، مثل مجلدات المشاركة والرسائل القديمة وسجلات التطبيقات.",
         "اربط كل مستوى بيانات بضابط رقابي لكل مرحلة من دورة حياته، من الإنشاء حتى الحذف، حتى يتم الاحتفاظ بالبيانات وحذفها تلقائيًا."
       ],
@@ -1541,12 +805,12 @@ const ITEMS = [
       "justification": "لا يمكنك حماية بيانات لا تعرف مكانها. النسخ المنسية من بيانات البطاقات تجعل الاختراق أكبر ونطاق التدقيق أوسع. كما توضح تدفقات البيانات الواضحة أين يجب تشفير البيانات أثناء انتقالها."
     },
     "de": {
-      "tldr": "Die Bank weiß, welche sensiblen Daten sie hat, wohin sie fließen und was im PCI-Scope liegt.",
-      "question": "Können Sie uns zeigen, wie Sie Daten klassifizieren, und ein aktuelles Diagramm, wie Karten- und Kundendaten über alle Kanäle erstellt, gespeichert, genutzt, geteilt, archiviert und gelöscht werden? Wann haben Sie Ihren PCI-DSS-Scope zuletzt bestätigt?",
+      "tldr": "Die Bank weiß, welche sensiblen Daten sie hat, wohin sie fließen und welche Systeme Kartendaten verarbeiten.",
+      "question": "Können Sie uns zeigen, wie Sie Daten klassifizieren, und ein aktuelles Diagramm, wie Karten- und Kundendaten über alle Kanäle erstellt, gespeichert, genutzt, geteilt, archiviert und gelöscht werden? Wann haben Sie zuletzt bestätigt, welche Systeme Kartendaten speichern, verarbeiten oder senden?",
       "actions": [
         "Holen Sie die Datenflussdiagramme für jeden Kanal (Mobile App, Filialen und Geldautomaten, Kartenswitch, SWIFT, Cloud) und vergleichen Sie jeden Fluss mit dem, was das Netzwerkteam tatsächlich sieht.",
         "Datenstufen (Öffentlich, Intern, Vertraulich, Streng vertraulich) sollten definiert und auf Datenbanken, Dateifreigaben und Backups angewendet sein.",
-        "Bestätigen Sie, dass der PCI-DSS-Scope in den letzten 12 Monaten und nach jeder großen Änderung dokumentiert und bestätigt wurde.",
+        "Bestätigen Sie, dass die Liste der Systeme, die Kartendaten speichern, verarbeiten oder senden, in den letzten 12 Monaten und nach jeder großen Änderung dokumentiert und bestätigt wurde.",
         "Fordern Sie den letzten Scan an, der Kartennummern an falschen Orten sucht, z. B. in Dateifreigaben, alten E-Mails und App-Logs.",
         "Jede Datenstufe mit einer Kontrolle für jede Phase ihres Lebenszyklus verknüpfen, von der Erstellung bis zur Löschung, damit Aufbewahrung und Löschung automatisch erfolgen."
       ],
@@ -1570,11 +834,8 @@ const ITEMS = [
       "MAIL"
     ],
     "refs": [
-      "ISO:A.6.3",
       "CSF:PR.AT-01",
-      "53:AT-2(3)",
-      "PCI:12.6.3.1",
-      "PCI:5.4.1"
+      "53:AT-2(3)"
     ],
     "tldr": "Staff can spot and report phishing and scams, and email has tools that block phishing.",
     "question": "Do all staff and contractors get security awareness training when they join and at least once a year, including fake phishing tests? Do you have automatic anti-phishing tools on email?",
@@ -1637,11 +898,8 @@ const ITEMS = [
       "NET"
     ],
     "refs": [
-      "ISO:A.8.5",
       "CSF:PR.AA-03",
-      "53:IA-2(1)",
-      "PCI:8.4.2",
-      "PCI:8.5.1"
+      "53:IA-2(1)"
     ],
     "tldr": "Every admin login, remote login and login to the card environment needs MFA that nobody can skip.",
     "question": "Is MFA required for all non-console access to the card data environment, all remote access from outside the network, and all admin accounts? Can anyone, even an admin, skip it?",
@@ -1657,7 +915,7 @@ const ITEMS = [
       "Break-glass procedure",
       "MFA exception list"
     ],
-    "justification": "Stolen passwords are the cheapest way into a bank. With MFA a leaked password alone is useless, and PCI DSS requires MFA for all non-console access to the card environment.",
+    "justification": "Stolen passwords are the cheapest way into a bank. With MFA a leaked password alone is useless, and NIST SP 800-53 IA-2(1) requires multi-factor authentication for all admin (privileged) accounts.",
     "presenter": 1,
     "ar": {
       "tldr": "كل تسجيل دخول إداري أو عن بُعد أو إلى بيئة البطاقات يحتاج إلى مصادقة متعددة العوامل (MFA) لا يمكن لأحد تجاوزها.",
@@ -1674,7 +932,7 @@ const ITEMS = [
         "إجراء حسابات الطوارئ",
         "قائمة استثناءات MFA"
       ],
-      "justification": "كلمات المرور المسروقة هي أرخص طريق لدخول البنك. مع MFA تصبح كلمة المرور المسرّبة وحدها بلا فائدة، ويشترط PCI DSS المصادقة متعددة العوامل لكل دخول غير مباشر إلى بيئة البطاقات."
+      "justification": "كلمات المرور المسروقة هي أرخص طريق لدخول البنك. مع MFA تصبح كلمة المرور المسرّبة وحدها بلا فائدة، ويشترط الضابط IA-2(1) في NIST SP 800-53 المصادقة متعددة العوامل لكل الحسابات الإدارية (ذات الصلاحيات)."
     },
     "de": {
       "tldr": "Jede Admin-Anmeldung, Fernanmeldung und Anmeldung in der Kartenumgebung braucht MFA, die niemand umgehen kann.",
@@ -1691,7 +949,7 @@ const ITEMS = [
         "Break-Glass-Verfahren",
         "Liste der MFA-Ausnahmen"
       ],
-      "justification": "Gestohlene Passwörter sind der billigste Weg in eine Bank. Mit MFA ist ein geleaktes Passwort allein nutzlos, und PCI DSS verlangt MFA für jeden Nicht-Konsolen-Zugriff auf die Kartenumgebung."
+      "justification": "Gestohlene Passwörter sind der billigste Weg in eine Bank. Mit MFA ist ein geleaktes Passwort allein nutzlos, und NIST SP 800-53 IA-2(1) verlangt Multi-Faktor-Authentifizierung für alle Admin-Konten (privilegierte Konten)."
     }
   },
   {
@@ -1704,12 +962,9 @@ const ITEMS = [
       "OWN"
     ],
     "refs": [
-      "ISO:A.5.18",
       "CSF:PR.AA-05",
       "53:AC-6",
-      "53:AC-5",
-      "PCI:7.2.4",
-      "PCI:8.2.6"
+      "53:AC-5"
     ],
     "tldr": "People only get the access their job needs, it is rechecked every 6 months, and duties are split.",
     "question": "Do you give access through roles based on job and least privilege? Do managers recheck all user and vendor accounts at least every 6 months? Are leavers' accounts turned off right away?",
@@ -1769,10 +1024,8 @@ const ITEMS = [
       "ITOPS"
     ],
     "refs": [
-      "ISO:A.8.2",
       "CSF:PR.AA-05",
-      "53:AC-6(5)",
-      "PCI:8.6.1"
+      "53:AC-6(5)"
     ],
     "tldr": "Admin passwords are kept in a vault, given only when needed, and admin sessions are recorded.",
     "question": "Are admin accounts (domain admins, database admins, root and cloud super users) limited to named people and managed through a PAM vault, with access given only when needed and sessions recorded? Who reviews what admins do?",
@@ -1835,12 +1088,8 @@ const ITEMS = [
       "APPSEC"
     ],
     "refs": [
-      "ISO:A.5.17",
       "CSF:PR.AA-01",
-      "53:IA-5(1)",
-      "PCI:8.3.6",
-      "PCI:8.3.4",
-      "PCI:8.2.8"
+      "53:IA-5(1)"
     ],
     "tldr": "Passwords are long enough, accounts lock after too many wrong tries, and passwords are stored salted and slowly hashed.",
     "question": "Do password rules require at least 12 characters, lock the account after 10 wrong tries or less for at least 30 minutes, and log users out after 15 idle minutes? How do you store staff and customer passwords?",
@@ -1900,10 +1149,8 @@ const ITEMS = [
       "ITOPS"
     ],
     "refs": [
-      "ISO:A.7.2",
       "CSF:PR.AA-06",
-      "53:PE-3",
-      "PCI:9.2.1.1"
+      "53:PE-3"
     ],
     "tldr": "Physical controls stop, detect and respond to break-ins at data centers, HSM rooms and branches.",
     "question": "How do you control who enters data centers, HSM and key ceremony rooms and network closets? Do you use badges with fingerprints, double doors, cameras and visitor logs? How fast is a leaver's badge turned off?",
@@ -1969,10 +1216,8 @@ const ITEMS = [
       "DEVOPS"
     ],
     "refs": [
-      "ISO:A.5.17",
       "CSF:PR.AA-01",
-      "53:IA-5(7)",
-      "PCI:8.6.2"
+      "53:IA-5(7)"
     ],
     "tldr": "System and API accounts are listed, their secrets are kept in a vault, and secrets are never written in code.",
     "question": "Are app, service and API accounts listed with an owner and blocked from normal login where possible? Are their secrets kept in a vault, not in source code or config files?",
@@ -2032,12 +1277,8 @@ const ITEMS = [
       "CISO"
     ],
     "refs": [
-      "ISO:A.8.22",
       "CSF:PR.IR-01",
-      "53:SC-7",
-      "PCI:1.3.1",
-      "PCI:1.2.7",
-      "PCI:11.4.5"
+      "53:SC-7"
     ],
     "tldr": "The card environment is separated, only needed traffic is allowed, and the separation is tested.",
     "question": "Is the card data environment separated from staff, guest and partner networks by firewalls whose rules are written, justified and block everything else by default? Are the rules reviewed at least every 6 months, and was the separation pen tested in the last 12 months?",
@@ -2099,10 +1340,8 @@ const ITEMS = [
       "NET"
     ],
     "refs": [
-      "ISO:A.8.20",
       "CSF:PR.IR-01",
-      "53:IA-3",
-      "PCI:2.2.1"
+      "53:IA-3"
     ],
     "tldr": "Switches block ARP spoofing and fake DHCP servers, which allow man-in-the-middle attacks.",
     "question": "On branch and data center switches, are Dynamic ARP Inspection, DHCP snooping and port security on? Do key gateways use static ARP entries where possible, and are unused ports turned off?",
@@ -2163,10 +1402,8 @@ const ITEMS = [
       "ISP"
     ],
     "refs": [
-      "ISO:A.8.6",
       "CSF:PR.IR-04",
-      "53:SC-5",
-      "PCI:6.4.2"
+      "53:SC-5"
     ],
     "tldr": "Online and mobile banking stay up during flood (DDoS) attacks on the network, protocol and app layers.",
     "question": "Do you have DDoS cleaning from your ISP or a cloud provider, SYN flood protection like SYN cookies, and rate limits with a web application firewall against HTTP floods? When did you last test it?",
@@ -2228,10 +1465,8 @@ const ITEMS = [
       "NET"
     ],
     "refs": [
-      "ISO:A.6.7",
       "CSF:PR.IR-01",
-      "53:AC-18(1)",
-      "PCI:11.2.1"
+      "53:AC-18(1)"
     ],
     "tldr": "Office Wi-Fi uses business-grade encryption, and remote access uses a VPN with device certificates.",
     "question": "Is office Wi-Fi on WPA3-Enterprise, or WPA2-Enterprise with 802.1X? Is guest Wi-Fi separated from internal networks? Do you scan for fake access points, and does the VPN use device certificates plus MFA?",
@@ -2292,10 +1527,8 @@ const ITEMS = [
       "MSSP"
     ],
     "refs": [
-      "ISO:A.8.16",
       "CSF:DE.CM-01",
-      "53:SI-4",
-      "PCI:11.5.1"
+      "53:SI-4"
     ],
     "tldr": "Traffic into and inside the card environment is watched for attacks in real time.",
     "question": "Are intrusion detection or prevention sensors placed at the edge of the card environment and at key points inside? Are signatures up to date, and do alerts go to a 24/7 SOC that can block an IP or end a session?",
@@ -2355,14 +1588,11 @@ const ITEMS = [
       "CISO"
     ],
     "refs": [
-      "ISO:A.5.9",
       "CSF:ID.AM-01",
-      "53:CM-8",
-      "PCI:12.5.1",
-      "PCI:12.3.4"
+      "53:CM-8"
     ],
     "tldr": "Every device, app and cloud service is listed with an owner and support status.",
-    "question": "Do you keep an automatic, up-to-date list of hardware, software, cloud services and PCI scope systems, with owner, purpose and support or end-of-life status?",
+    "question": "Do you keep an automatic, up-to-date list of hardware, software, cloud services and systems that handle card data, with owner, purpose and support or end-of-life status?",
     "actions": [
       "Run a network discovery scan and compare it with the list. Every unknown device is a finding.",
       "Ask for the end-of-life software list and the yearly technology review with replacement plans.",
@@ -2378,7 +1608,7 @@ const ITEMS = [
     "presenter": 2,
     "ar": {
       "tldr": "كل جهاز وتطبيق وخدمة سحابية مُدرج في قائمة مع مالكه وحالة الدعم الخاصة به.",
-      "question": "هل تحتفظون بقائمة آلية ومحدّثة للأجهزة والبرمجيات والخدمات السحابية والأنظمة الداخلة في نطاق PCI، مع المالك والغرض وحالة الدعم أو انتهاء العمر الافتراضي؟",
+      "question": "هل تحتفظون بقائمة آلية ومحدّثة للأجهزة والبرمجيات والخدمات السحابية والأنظمة التي تتعامل مع بيانات البطاقات، مع المالك والغرض وحالة الدعم أو انتهاء العمر الافتراضي؟",
       "actions": [
         "شغّل فحصًا لاكتشاف الشبكة وقارنه بالقائمة. كل جهاز غير معروف يُعتبر ملاحظة.",
         "اطلب قائمة البرمجيات المنتهي دعمها، والمراجعة السنوية للتقنيات مع خطط الاستبدال.",
@@ -2394,7 +1624,7 @@ const ITEMS = [
     },
     "de": {
       "tldr": "Jedes Gerät, jede Anwendung und jeder Cloud-Dienst ist mit Verantwortlichem und Support-Status erfasst.",
-      "question": "Führen Sie eine automatische, aktuelle Liste von Hardware, Software, Cloud-Diensten und Systemen im PCI-Scope, mit Verantwortlichem, Zweck und Support- bzw. End-of-Life-Status?",
+      "question": "Führen Sie eine automatische, aktuelle Liste von Hardware, Software, Cloud-Diensten und Systemen, die Kartendaten verarbeiten, mit Verantwortlichem, Zweck und Support- bzw. End-of-Life-Status?",
       "actions": [
         "Führen Sie einen Netzwerk-Discovery-Scan durch und vergleichen Sie ihn mit der Liste. Jedes unbekannte Gerät ist ein Befund.",
         "Fordern Sie die Liste der Software ohne Herstellersupport und die jährliche Technologieprüfung mit Ersatzplänen an.",
@@ -2419,15 +1649,11 @@ const ITEMS = [
       "SOC"
     ],
     "refs": [
-      "ISO:A.8.8",
       "CSF:ID.RA-01",
-      "53:RA-5",
-      "PCI:6.3.3",
-      "PCI:11.3.1",
-      "PCI:11.3.2"
+      "53:RA-5"
     ],
     "tldr": "Weaknesses are found at least every quarter, and critical patches are installed within 1 month.",
-    "question": "Do you run logged-in internal scans and external scans by an Approved Scanning Vendor at least every 3 months and after big changes? Are findings ranked by risk, and are critical patches installed within 1 month of release?",
+    "question": "Do you run logged-in internal scans and external scans by an independent scanning provider at least every 3 months and after big changes? Are findings ranked by risk, and are critical patches installed within 1 month of release?",
     "actions": [
       "Get the internal and external scans of the last 4 quarters. There should be a passing external scan for each quarter.",
       "Pick 10 critical vulnerabilities and count the days from the vendor's patch to installation.",
@@ -2444,7 +1670,7 @@ const ITEMS = [
     "presenter": 2,
     "ar": {
       "tldr": "تُكتشف الثغرات مرة كل ربع سنة على الأقل، وتُثبَّت التحديثات الحرجة خلال شهر واحد.",
-      "question": "هل تُجرون فحوصات داخلية بحسابات مسجّلة وفحوصات خارجية بواسطة مورّد فحص معتمد (ASV) كل 3 أشهر على الأقل وبعد التغييرات الكبيرة؟ هل تُرتَّب النتائج حسب الخطورة، وهل تُثبَّت التحديثات الحرجة خلال شهر من صدورها؟",
+      "question": "هل تُجرون فحوصات داخلية بحسابات مسجّلة وفحوصات خارجية بواسطة مزوّد فحص مستقل كل 3 أشهر على الأقل وبعد التغييرات الكبيرة؟ هل تُرتَّب النتائج حسب الخطورة، وهل تُثبَّت التحديثات الحرجة خلال شهر من صدورها؟",
       "actions": [
         "احصل على الفحوصات الداخلية والخارجية لآخر 4 أرباع سنة. يجب وجود فحص خارجي ناجح لكل ربع.",
         "اختر 10 ثغرات حرجة واحسب عدد الأيام من صدور التحديث من المورّد حتى تثبيته.",
@@ -2461,7 +1687,7 @@ const ITEMS = [
     },
     "de": {
       "tldr": "Schwachstellen werden mindestens quartalsweise gesucht, und kritische Patches werden innerhalb eines Monats installiert.",
-      "question": "Führen Sie mindestens alle 3 Monate und nach großen Änderungen authentifizierte interne Scans und externe Scans durch einen zugelassenen Scan-Anbieter (ASV) durch? Werden Befunde nach Risiko geordnet, und werden kritische Patches innerhalb eines Monats nach Veröffentlichung installiert?",
+      "question": "Führen Sie mindestens alle 3 Monate und nach großen Änderungen authentifizierte interne Scans und externe Scans durch einen unabhängigen Scan-Anbieter durch? Werden Befunde nach Risiko geordnet, und werden kritische Patches innerhalb eines Monats nach Veröffentlichung installiert?",
       "actions": [
         "Holen Sie die internen und externen Scans der letzten 4 Quartale ein. Für jedes Quartal sollte ein bestandener externer Scan vorliegen.",
         "Wählen Sie 10 kritische Schwachstellen und zählen Sie die Tage vom Hersteller-Patch bis zur Installation.",
@@ -2487,11 +1713,8 @@ const ITEMS = [
       "NET"
     ],
     "refs": [
-      "ISO:A.8.9",
       "CSF:PR.PS-01",
-      "53:CM-6",
-      "PCI:2.2.1",
-      "PCI:2.2.2"
+      "53:CM-6"
     ],
     "tldr": "Systems are built from hardened setups, with default settings changed and extra services removed.",
     "question": "Are servers, databases, network devices and cloud resources built from written hardening standards based on industry benchmarks? Are vendor default accounts changed or turned off, extra services removed, and changes to settings detected?",
@@ -2554,11 +1777,7 @@ const ITEMS = [
       "CISO"
     ],
     "refs": [
-      "ISO:A.8.29",
-      "53:CA-8",
-      "PCI:11.4.2",
-      "PCI:11.4.3",
-      "PCI:6.2.4"
+      "53:CA-8"
     ],
     "tldr": "Independent pen tests and secure coding tests cover the network, mobile app and APIs.",
     "question": "Do qualified, independent testers run internal and external pen tests at least every 12 months and after big changes, including the mobile banking app and APIs? Are serious findings retested and closed? Is security testing part of development?",
@@ -2621,12 +1840,8 @@ const ITEMS = [
       "SOC"
     ],
     "refs": [
-      "ISO:A.8.7",
       "53:SI-3",
-      "53:CM-7(5)",
-      "PCI:5.2.1",
-      "PCI:5.2.3",
-      "PCI:5.3.1"
+      "53:CM-7(5)"
     ],
     "tldr": "All devices and servers run up-to-date EDR, and critical servers only run approved software.",
     "question": "Is EDR or anti-malware on every device and server, updated automatically and watched centrally? Are systems marked as not at risk checked again? Can critical servers like the card switch and SWIFT machines run only approved apps?",
@@ -2690,12 +1905,7 @@ const ITEMS = [
       "CISO"
     ],
     "refs": [
-      "ISO:A.8.24",
-      "53:SC-28(1)",
-      "PCI:3.2.1",
-      "PCI:3.3.1",
-      "PCI:3.5.1",
-      "PCI:3.5.1.2"
+      "53:SC-28(1)"
     ],
     "tldr": "Card numbers are never stored in plain text, and sensitive card data is not kept after a payment is approved.",
     "question": "Wherever card numbers (PAN) are stored, in databases, files, logs or backups, are they unreadable (tokens, truncation, keyed hashing or strong encryption)? Are CVV, PIN and full track data never kept after approval, and is old card data deleted based on a retention policy?",
@@ -2759,11 +1969,7 @@ const ITEMS = [
       "CARD"
     ],
     "refs": [
-      "ISO:A.8.11",
-      "53:SA-3(2)",
-      "PCI:3.4.1",
-      "PCI:6.5.5",
-      "PCI:6.5.6"
+      "53:SA-3(2)"
     ],
     "tldr": "Staff only see masked card numbers, and test systems use masked, token or fake data.",
     "question": "Are card numbers masked on screens and reports so that at most the BIN and last 4 digits show, unless someone has a written need? Do development, test and analytics systems use only masked, token or fake data?",
@@ -2827,11 +2033,9 @@ const ITEMS = [
       "ITOPS"
     ],
     "refs": [
-      "ISO:A.8.24",
       "CSF:PR.DS-01",
       "53:SC-28",
-      "53:SC-13",
-      "PCI:3.5.1"
+      "53:SC-13"
     ],
     "tldr": "Data is encrypted at the right level: field or app level for the most valuable data, full disk for laptops and drives.",
     "question": "Which encryption protects customer data at rest: field, column or app level for core banking and card data, full disk for laptops and USB drives, encrypted backups and VM snapshots, bank-managed keys in the cloud? Are only approved algorithms and modes used?",
@@ -2895,11 +2099,7 @@ const ITEMS = [
       "VRM"
     ],
     "refs": [
-      "ISO:A.7.14",
-      "ISO:A.8.10",
-      "53:MP-6",
-      "PCI:9.4.7",
-      "PCI:9.4.6"
+      "53:MP-6"
     ],
     "tldr": "Data and drives are destroyed so they can't be recovered when no longer needed.",
     "question": "When servers, disks, ATMs, HSMs, phones or paper records are retired, how is the data destroyed (crypto erase, overwriting, degaussing or shredding)? Do you keep certificates of destruction, also from disposal vendors?",
@@ -2960,10 +2160,8 @@ const ITEMS = [
       "DPO"
     ],
     "refs": [
-      "ISO:A.8.12",
       "CSF:PR.DS-02",
-      "53:SC-7(10)",
-      "PCI:12.10.7"
+      "53:SC-7(10)"
     ],
     "tldr": "Ways data can leak (email, web uploads, cloud sync, USB, printing) are watched and controlled.",
     "question": "Do DLP rules catch card numbers and national ID numbers leaving by email, web upload, cloud sync, USB and printing? Are USB drives blocked by default? What do you do when card data is found where it shouldn't be?",
@@ -3027,11 +2225,8 @@ const ITEMS = [
       "DIGI"
     ],
     "refs": [
-      "ISO:A.8.24",
       "CSF:PR.DS-02",
-      "53:SC-8(1)",
-      "PCI:4.2.1",
-      "PCI:12.3.3"
+      "53:SC-8(1)"
     ],
     "tldr": "All sensitive traffic uses TLS 1.2 or 1.3 with strong settings, and old protocols are off.",
     "question": "Is all card and customer data (online banking, mobile APIs, internal service calls, database connections, partner links) protected with TLS 1.2 or 1.3 and approved cipher suites with forward secrecy? Are SSL, TLS 1.0 and 1.1, RC4, 3DES and NULL or EXPORT suites turned off?",
@@ -3094,10 +2289,7 @@ const ITEMS = [
       "ITOPS"
     ],
     "refs": [
-      "ISO:A.8.24",
-      "53:SC-17",
-      "PCI:4.2.1.1",
-      "PCI:4.2.1"
+      "53:SC-17"
     ],
     "tldr": "Certificates are listed, issued by controlled CAs, watched for expiry and checked for revocation.",
     "question": "Do you keep a list of all trusted keys and certificates (public and internal) with owners and expiry dates? Is the internal root CA offline and protected by an HSM? Is every request checked before a certificate is issued, and do systems check revocation (CRL or OCSP stapling)?",
@@ -3160,12 +2352,7 @@ const ITEMS = [
       "CARD"
     ],
     "refs": [
-      "ISO:A.8.24",
-      "53:SC-12",
-      "PCI:3.6.1",
-      "PCI:3.7.1",
-      "PCI:3.7.4",
-      "PCI:3.7.6"
+      "53:SC-12"
     ],
     "tldr": "Keys are made in HSMs, protected by other keys, changed on schedule and never stored in plain text.",
     "question": "Are the keys for card data and payment messages made with strong randomness inside approved HSMs, stored under key-encrypting keys and never in plain text in code or config? Are they handled with split knowledge and dual control, changed at the end of their lifetime, and replaced right away if they may be compromised?",
@@ -3231,7 +2418,6 @@ const ITEMS = [
       "APPSEC"
     ],
     "refs": [
-      "ISO:A.5.14",
       "CSF:PR.DS-02",
       "53:SC-8(1)",
       "53:AU-10"
@@ -3296,10 +2482,8 @@ const ITEMS = [
       "NET"
     ],
     "refs": [
-      "ISO:A.8.21",
       "CSF:PR.DS-02",
-      "53:AC-17(2)",
-      "PCI:4.2.1"
+      "53:AC-17(2)"
     ],
     "tldr": "Links to branches, ATMs, the DR site and partners use IPsec ESP with strong key exchange settings.",
     "question": "Are site-to-site links (branches, ATMs, DR site, card networks, partners) protected by IPsec with ESP, IKEv2, certificates or a strong pre-shared key, anti-replay and modern algorithms?",
@@ -3356,12 +2540,7 @@ const ITEMS = [
       "MSSP"
     ],
     "refs": [
-      "ISO:A.8.15",
-      "ISO:A.8.17",
-      "53:AU-9",
-      "PCI:10.4.1",
-      "PCI:10.5.1",
-      "PCI:10.6.1"
+      "53:AU-9"
     ],
     "tldr": "Security logs go to a SIEM, are reviewed daily, can't be changed, use synced time and are kept 12 months.",
     "question": "Are audit logs on for all card environment and critical systems, and sent to a central SIEM almost in real time? Are they reviewed at least daily with automatic rules, protected from changes, synced to a trusted time source, and kept 12 months with the last 3 months ready to search?",
@@ -3428,7 +2607,6 @@ const ITEMS = [
       "SOC"
     ],
     "refs": [
-      "ISO:A.8.18",
       "CSF:PR.DS-10",
       "53:SI-16",
       "53:SC-39"
@@ -3494,7 +2672,6 @@ const ITEMS = [
       "DATA"
     ],
     "refs": [
-      "ISO:A.8.27",
       "CSF:PR.DS-10",
       "53:SC-4"
     ],
@@ -3550,10 +2727,7 @@ const ITEMS = [
       "APPSEC"
     ],
     "refs": [
-      "ISO:A.8.26",
-      "53:SI-7",
-      "PCI:6.4.3",
-      "PCI:11.6.1"
+      "53:SI-7"
     ],
     "tldr": "Scripts on customer login and payment pages are approved, checked for changes and watched for tampering.",
     "question": "For the online banking login and card payment pages, do you keep a list of every script with a written reason? Do you use Content Security Policy and Subresource Integrity, and a tool that alerts on changes to page scripts and security headers?",
@@ -3614,12 +2788,8 @@ const ITEMS = [
       "LEGAL"
     ],
     "refs": [
-      "ISO:A.5.24",
       "CSF:RS.MA-01",
-      "53:IR-8",
-      "PCI:12.10.1",
-      "PCI:12.10.2",
-      "PCI:12.10.3"
+      "53:IR-8"
     ],
     "tldr": "A tested incident response plan with named 24/7 responders covers everything from detection to recovery and lessons learned.",
     "question": "Do you have an incident response plan with clear roles, 24/7 on-call people, and steps to escalate and inform regulators, card brands, customers and police? Is it tested at least every 12 months, and does it have playbooks for ransomware, card data breaches and DDoS?",
@@ -3685,11 +2855,9 @@ const ITEMS = [
       "BCM"
     ],
     "refs": [
-      "ISO:A.8.13",
       "CSF:RC.RP-03",
       "53:CP-9",
-      "53:CP-9(1)",
-      "PCI:9.4.1.1"
+      "53:CP-9(1)"
     ],
     "tldr": "Critical data has encrypted backups that can't be changed or are offline, and they are checked and test-restored.",
     "question": "Are backups of core banking, card and directory systems kept in at least one copy that can't be changed or is offline? Are they encrypted, separate from production logins, checked before restore, and test-restored against the recovery targets at least twice a year?",
@@ -3752,7 +2920,6 @@ const ITEMS = [
       "ITOPS"
     ],
     "refs": [
-      "ISO:A.5.30",
       "CSF:RC.RP-01",
       "53:CP-4",
       "53:CP-7"
@@ -3815,10 +2982,8 @@ const ITEMS = [
       "LEGAL"
     ],
     "refs": [
-      "ISO:A.5.28",
       "CSF:RS.AN-03",
-      "53:IR-4",
-      "PCI:12.10.6"
+      "53:IR-4"
     ],
     "tldr": "Alerts are sorted by a severity scale, and evidence is collected with chain of custody to find the root cause.",
     "question": "Is there a written severity scale for sorting incidents? Are forensic images and logs collected with chain of custody? Is a root cause analysis done after every major incident and used to improve controls?",
@@ -3879,18 +3044,15 @@ const ITEMS = [
       "CISO"
     ],
     "refs": [
-      "ISO:A.5.20",
       "CSF:GV.SC-05",
-      "53:SR-6",
-      "PCI:12.8.2",
-      "PCI:12.8.3"
+      "53:SR-6"
     ],
     "tldr": "Every vendor that touches bank data is listed, checked before signing, and bound by security terms.",
     "question": "Do you keep a list of all outside providers that store, process or could affect customer or card data, ranked by importance? Do you check their security before signing, and do contracts include security responsibility, right to audit, breach notice and data location?",
     "actions": [
       "Get the provider list and compare it with accounts payable records to find vendors that are missing.",
       "Read 3 critical vendor contracts and look for the security terms.",
-      "Due diligence proof (questionnaires, SOC 2 reports, PCI certificates) should be dated before onboarding.",
+      "Due diligence proof (questionnaires, SOC 2 reports, security certificates) should be dated before onboarding.",
       "Improvement: deeper checks for the most important vendors, lighter ones for the rest."
     ],
     "evidence": [
@@ -3906,7 +3068,7 @@ const ITEMS = [
       "actions": [
         "احصل على قائمة المزوّدين وقارنها بسجلات الحسابات الدائنة لإيجاد الموردين غير المدرجين.",
         "اقرأ 3 عقود لموردين حرجين وابحث عن الشروط الأمنية.",
-        "يجب أن يكون إثبات العناية الواجبة (استبيانات، تقارير SOC 2، شهادات PCI) مؤرخًا قبل بدء التعامل.",
+        "يجب أن يكون إثبات العناية الواجبة (استبيانات، تقارير SOC 2، شهادات أمنية) مؤرخًا قبل بدء التعامل.",
         "فحوصات أعمق للموردين الأهم، وأخف لبقية الموردين."
       ],
       "evidence": [
@@ -3922,7 +3084,7 @@ const ITEMS = [
       "actions": [
         "Holen Sie die Anbieterliste ein und vergleichen Sie sie mit der Kreditorenbuchhaltung, um fehlende Lieferanten zu finden.",
         "Lesen Sie 3 Verträge mit kritischen Lieferanten und suchen Sie nach den Sicherheitsklauseln.",
-        "Nachweise der Sorgfaltsprüfung (Fragebögen, SOC-2-Berichte, PCI-Zertifikate) sollten vor dem Onboarding datiert sein.",
+        "Nachweise der Sorgfaltsprüfung (Fragebögen, SOC-2-Berichte, Sicherheitszertifikate) sollten vor dem Onboarding datiert sein.",
         "Tiefere Prüfungen für die wichtigsten Lieferanten, leichtere für die übrigen."
       ],
       "evidence": [
@@ -3944,14 +3106,11 @@ const ITEMS = [
       "MSSP"
     ],
     "refs": [
-      "ISO:A.5.22",
       "CSF:GV.SC-07",
-      "53:SA-9",
-      "PCI:12.8.4",
-      "PCI:12.8.5"
+      "53:SA-9"
     ],
     "tldr": "Vendors' compliance is checked at least every year, and it is clear who owns each control.",
-    "question": "Do you check each critical provider's security and PCI status at least every 12 months? Do you have a responsibility matrix that shows which controls the provider runs, which the bank runs, and which are shared, especially for cloud and managed security services?",
+    "question": "Do you check each critical provider's security and compliance status at least every 12 months? Do you have a responsibility matrix that shows which controls the provider runs, which the bank runs, and which are shared, especially for cloud and managed security services?",
     "actions": [
       "Look at the current certificates and SOC 2 reports and the dates they cover.",
       "Go through the responsibility matrix for each cloud service and the MSSP and find controls nobody owns.",
@@ -3967,7 +3126,7 @@ const ITEMS = [
     "presenter": 4,
     "ar": {
       "tldr": "يُفحص امتثال الموردين سنويًا على الأقل، ويكون واضحًا من يملك كل ضابط رقابي.",
-      "question": "هل تفحصون أمان كل مزوّد حرج وحالة امتثاله لـ PCI كل 12 شهرًا على الأقل؟ هل لديكم مصفوفة مسؤوليات توضح أي الضوابط يديرها المزوّد، وأيها يديرها البنك، وأيها مشترك، خاصة لخدمات السحابة والخدمات الأمنية المُدارة؟",
+      "question": "هل تفحصون أمان كل مزوّد حرج وحالة امتثاله كل 12 شهرًا على الأقل؟ هل لديكم مصفوفة مسؤوليات توضح أي الضوابط يديرها المزوّد، وأيها يديرها البنك، وأيها مشترك، خاصة لخدمات السحابة والخدمات الأمنية المُدارة؟",
       "actions": [
         "راجع الشهادات وتقارير SOC 2 الحالية والفترات التي تغطيها.",
         "راجع مصفوفة المسؤوليات لكل خدمة سحابية ولمزوّد الخدمات الأمنية المُدارة (MSSP)، وابحث عن ضوابط بلا مالك.",
@@ -3983,7 +3142,7 @@ const ITEMS = [
     },
     "de": {
       "tldr": "Die Compliance der Lieferanten wird mindestens jährlich geprüft, und es ist klar, wem jede Kontrolle gehört.",
-      "question": "Prüfen Sie die Sicherheit und den PCI-Status jedes kritischen Anbieters mindestens alle 12 Monate? Haben Sie eine Verantwortungsmatrix, die zeigt, welche Kontrollen der Anbieter, welche die Bank und welche beide gemeinsam betreiben, besonders bei Cloud- und Managed-Security-Diensten?",
+      "question": "Prüfen Sie die Sicherheit und den Compliance-Status jedes kritischen Anbieters mindestens alle 12 Monate? Haben Sie eine Verantwortungsmatrix, die zeigt, welche Kontrollen der Anbieter, welche die Bank und welche beide gemeinsam betreiben, besonders bei Cloud- und Managed-Security-Diensten?",
       "actions": [
         "Sehen Sie sich die aktuellen Zertifikate und SOC-2-Berichte und die abgedeckten Zeiträume an.",
         "Gehen Sie die Verantwortungsmatrix für jeden Cloud-Dienst und den MSSP durch und finden Sie Kontrollen ohne Verantwortlichen.",
@@ -4009,10 +3168,8 @@ const ITEMS = [
       "DEVOPS"
     ],
     "refs": [
-      "ISO:A.5.21",
       "CSF:ID.RA-09",
-      "53:SI-7(15)",
-      "PCI:6.3.2"
+      "53:SI-7(15)"
     ],
     "tldr": "Software and updates are checked with signatures to prove they are real, and their parts are tracked.",
     "question": "Do you check code signatures on all software and updates before installing them? Do you keep a software bill of materials (SBOM) for in-house and vendor apps like mobile banking and core systems, and track open source parts for known weaknesses?",
