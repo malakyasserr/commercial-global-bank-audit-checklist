@@ -278,7 +278,7 @@ var I18N = {
       stMeaning: {
         ok: "The client showed proof for all required action items. If all of them are ticked, the item becomes compliant by itself.",
         pt: "The client showed proof for some action items. The rest go to the action list.",
-        gap: "The control is missing or does not work. All open action items go to the action list.",
+        gap: "The control is missing or does not work. All open action items go to the action list. We choose it by hand, and ticking boxes later does not change it.",
         na: "The item does not apply to this client. We write the reason in the notes.",
         ns: "We have not asked about this item yet."
       },
@@ -346,7 +346,7 @@ var I18N = {
       stMeaning: {
         ok: "أظهر العميل إثباتًا لكل الإجراءات المطلوبة. إذا تم تعليم كل الإجراءات، يصبح البند ممتثلًا تلقائيًا.",
         pt: "أظهر العميل إثباتًا لبعض الإجراءات. الباقي يذهب إلى قائمة الإجراءات.",
-        gap: "الضابط غير موجود أو لا يعمل. كل الإجراءات المفتوحة تذهب إلى قائمة الإجراءات.",
+        gap: "الضابط غير موجود أو لا يعمل. كل الإجراءات المفتوحة تذهب إلى قائمة الإجراءات. نختارها يدويًا، ووضع العلامات بعد ذلك لا يغيّرها.",
         na: "البند لا ينطبق على هذا العميل. نكتب السبب في الملاحظات.",
         ns: "لم نسأل عن هذا البند بعد."
       },
@@ -414,7 +414,7 @@ var I18N = {
       stMeaning: {
         ok: "Der Kunde hat für alle erforderlichen Maßnahmen Nachweise gezeigt. Sind alle abgehakt, wird der Punkt automatisch konform.",
         pt: "Der Kunde hat für einige Maßnahmen Nachweise gezeigt. Der Rest kommt auf die Maßnahmenliste.",
-        gap: "Die Kontrolle fehlt oder funktioniert nicht. Alle offenen Maßnahmen kommen auf die Maßnahmenliste.",
+        gap: "Die Kontrolle fehlt oder funktioniert nicht. Alle offenen Maßnahmen kommen auf die Maßnahmenliste. Wir wählen ihn von Hand, und spätere Häkchen ändern ihn nicht.",
         na: "Der Punkt gilt für diesen Kunden nicht. Den Grund schreiben wir in die Notizen.",
         ns: "Zu diesem Punkt haben wir noch nicht gefragt."
       },
@@ -740,7 +740,7 @@ app.addEventListener("change", function (e) {
     s.ac[+el.getAttribute("data-i")] = el.checked;
     var req = it.actions.map(function (a, i) { return i; }).filter(function (i) { return !isEnh(it, i); });
     var done = req.filter(function (i) { return s.ac[i]; }).length;
-    if (done === req.length) s.st = "ok"; else if (done > 0) s.st = "pt"; else s.st = s.before || "ns";
+    if (s.st !== "gap" && s.st !== "na") { if (done === req.length) s.st = "ok"; else if (done > 0) s.st = "pt"; else s.st = s.before || "ns"; }
     save(); render(); return;
   }
   if ((id = el.getAttribute("data-st"))) { st(find(id)).st = el.value; save(); render(); return; }
